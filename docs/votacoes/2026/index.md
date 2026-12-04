@@ -2,17 +2,24 @@
 layout: default
 kind: indice
 title: "Votações de 2026"
-description: "As 157 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
+description: "As 164 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
 ---
 
 # Votações de 2026
 
-<p class="subtitulo">157 votações com voto individual recuperável.</p>
+<p class="subtitulo">164 votações com voto individual recuperável.</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
 | Data | Votação | Casa | Chamada |
 |---|---|---|---|
+| 03 dez 2026 | [Rejeitado o Requerimento.](../2562481-42/) | <span class="escopo">Câmara</span> | rejeitada |
+| 03 dez 2026 | [Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relato](../2562481-46/) | <span class="escopo">Câmara</span> | aprovada |
+| 02 dez 2026 | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relat](../2341099-75/) | <span class="escopo">Câmara</span> | aprovada |
+| 02 dez 2026 | [Mantido o texto.](../2341099-79/) | <span class="escopo">Câmara</span> | — |
+| 02 dez 2026 | [Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comis](../2636164-37/) | <span class="escopo">Câmara</span> | aprovada |
+| 02 dez 2026 | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).](../2659669-7/) | <span class="escopo">Câmara</span> | aprovada |
+| 02 dez 2026 | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).](../2661311-7/) | <span class="escopo">Câmara</span> | aprovada |
 | 25 nov 2026 | [Aprovado o Substitutivo ao Projeto de Lei nº 4.887, de 2023, adotado pela relatora da Comi](../2394518-60/) | <span class="escopo">Câmara</span> | aprovada |
 | 24 nov 2026 | [Aprovado o Substitutivo ao Projeto de Lei nº 1.969, de 2022, da Comissão de Direitos Human](../2332174-59/) | <span class="escopo">Câmara</span> | aprovada |
 | 23 nov 2026 | [Rejeitado o Requerimento.](../2655570-30/) | <span class="escopo">Câmara</span> | rejeitada |

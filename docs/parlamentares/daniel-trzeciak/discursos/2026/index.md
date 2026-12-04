@@ -7,7 +7,7 @@ description: "Os discursos de Daniel Trzeciak em 2026, com o sumário oficial e 
 
 # Discursos de 2026
 
-<p class="subtitulo"><b><a href="../../">Daniel Trzeciak</a></b> · PSDB · 13 discursos em 2026</p>
+<p class="subtitulo"><b><a href="../../">Daniel Trzeciak</a></b> · PSDB · 14 discursos em 2026</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
@@ -16,7 +16,16 @@ description: "Os discursos de Daniel Trzeciak em 2026, com o sumário oficial e 
 > neste site: o link de cada discurso leva ao **Diário da Câmara**
 > , onde ele está publicado, ou à **API** quando a origem não o publicou no Diário.
 
-## Substantivos — 13
+## Substantivos — 14
+
+<blockquote class="evidencia discurso" id="d-6749">
+<span class="data">02 dez 2026 · 16:28</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/204409/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-3896">
 <span class="data">08 jul 2026 · 15:44</span>
