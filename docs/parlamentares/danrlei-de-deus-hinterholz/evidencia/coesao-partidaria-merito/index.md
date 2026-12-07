@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Danrlei de Deus Hinterholz — Coesão com o próprio partido, Mérito"
-description: "A decomposição completa do número de Danrlei de Deus Hinterholz: 253 votações em 13 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Danrlei de Deus Hinterholz: 255 votações em 13 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Danrlei de Deus Hinterholz
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>70,0%</b> é <b>177</b> coincidências em
-<b>253</b> votações computáveis — as outras 76 estão
+<p><b>70,2%</b> é <b>179</b> coincidências em
+<b>255</b> votações computáveis — as outras 76 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>13 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,8 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 04 dez 2026 | Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. | Maioria do partido: sim (40 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2458742-130](../../../../votacoes/2458742-130/) |
+| 04 dez 2026 | Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. | Maioria do partido: sim (42 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2458742-137](../../../../votacoes/2458742-137/) |
 | 03 dez 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. | Maioria do partido: sim (36 sim / 10 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2562481-46](../../../../votacoes/2562481-46/) |
 | 02 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, ressalvado o destaque. Sim: 396; Não: 41; Total: 437. | Maioria do partido: sim (43 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2341099-75](../../../../votacoes/2341099-75/) |
 | 02 dez 2026 | Mantido o texto. Sim: 289; Não: 128; Total: 417. | Maioria do partido: sim (33 sim / 4 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2341099-79](../../../../votacoes/2341099-79/) |
@@ -43,8 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 12 ago 2026 | Rejeitadas as Emendas de Plenário. Sim: 108; Não: 275; Abstenção: 1; Total: 384. | Maioria do partido: nao (0 sim / 33 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2618177-73](../../../../votacoes/2618177-73/) |
 | 12 ago 2026 | Rejeitada a Emenda de Plenário nº 1. Sim: 105; Não: 233; Total: 338. | Maioria do partido: nao (4 sim / 24 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2618177-82](../../../../votacoes/2618177-82/) |
 | 14 jul 2026 | Rejeitada a Emenda de Plenário nº 2. Sim: 134; Não: 285; Abstenção: 2; Total: 421. | Maioria do partido: nao (6 sim / 31 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2638483-34](../../../../votacoes/2638483-34/) |
-| 07 jul 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 41, de 2026, adotado pela relatora da Comissão de Defesa dos Direitos da Mulher. Sim: 470; Não: 1; Total: 471. | Maioria do partido: sim (41 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2606313-36](../../../../votacoes/2606313-36/) |
-| 17 jun 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 4.133, de 2023, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 308; Não: 129; Abstenção: 1; Total: 438. | Maioria do partido: sim (32 sim / 4 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2382675-97](../../../../votacoes/2382675-97/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

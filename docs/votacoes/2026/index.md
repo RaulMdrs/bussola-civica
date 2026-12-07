@@ -2,17 +2,19 @@
 layout: default
 kind: indice
 title: "Votações de 2026"
-description: "As 164 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
+description: "As 166 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
 ---
 
 # Votações de 2026
 
-<p class="subtitulo">164 votações com voto individual recuperável.</p>
+<p class="subtitulo">166 votações com voto individual recuperável.</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
 | Data | Votação | Casa | Chamada |
 |---|---|---|---|
+| 04 dez 2026 | [Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de ](../2458742-130/) | <span class="escopo">Câmara</span> | aprovada |
+| 04 dez 2026 | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024.](../2458742-137/) | <span class="escopo">Câmara</span> | aprovada |
 | 03 dez 2026 | [Rejeitado o Requerimento.](../2562481-42/) | <span class="escopo">Câmara</span> | rejeitada |
 | 03 dez 2026 | [Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relato](../2562481-46/) | <span class="escopo">Câmara</span> | aprovada |
 | 02 dez 2026 | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relat](../2341099-75/) | <span class="escopo">Câmara</span> | aprovada |

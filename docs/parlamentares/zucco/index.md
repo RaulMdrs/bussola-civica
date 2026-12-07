@@ -18,9 +18,9 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">31,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">443 <span>votações computáveis</span></span><span class="n-detalhe">594 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">31,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">443 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
 | <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">20,8%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">379 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">82,8%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">563 <span>votações computáveis</span></span><span class="n-detalhe">594 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">82,8%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">563 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
 | <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">81,6%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">500 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
 {: .t-eixos}
 

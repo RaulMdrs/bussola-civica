@@ -14,7 +14,7 @@ description: "Alinhamento com o governo federal recortado pelos 12 temas com vot
 | [Administração Pública](administracao-publica/) | <span class="n"><b>168</b></span> | <span class="valor">56,7%</span> |
 | [Defesa e Segurança](defesa-e-seguranca/) | <span class="n"><b>42</b></span> | <span class="valor">57,5%</span> |
 | [Direito Penal e Processual Penal](direito-penal-e-processual-penal/) | <span class="n"><b>45</b></span> | <span class="valor">47,8%</span> |
-| [Direitos Humanos e Minorias](direitos-humanos-e-minorias/) | <span class="n"><b>73</b></span> | <span class="valor">59,1%</span> |
+| [Direitos Humanos e Minorias](direitos-humanos-e-minorias/) | <span class="n"><b>75</b></span> | <span class="valor">59,9%</span> |
 | [Economia](economia/) | <span class="n"><b>88</b></span> | <span class="valor">64,7%</span> |
 | [Energia, Recursos Hídricos e Minerais](energia-recursos-hidricos-e-minerais/) | <span class="n"><b>33</b></span> | <span class="valor">72,3%</span> |
 | [Finanças Públicas e Orçamento](financas-publicas-e-orcamento/) | <span class="n"><b>258</b></span> | <span class="valor">64,2%</span> |

@@ -18,9 +18,9 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">28,3%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">431 <span>votações computáveis</span></span><span class="n-detalhe">594 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">28,5%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">432 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
 | <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">20,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">393 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">52,8%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">542 <span>votações computáveis</span></span><span class="n-detalhe">594 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">52,9%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">544 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
 | <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">45,1%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">505 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
@@ -52,8 +52,8 @@ registrado e o link para a fonte. Nenhum número deste site fica sem isso.
 | [Meio Ambiente e Desenvolvimento Sustentável](../../temas/meio-ambiente-e-desenvolvimento-sustentavel/) | <span class="valor">24,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>50</b></span> |
 | [Trabalho e Emprego](../../temas/trabalho-e-emprego/) | <span class="valor">20,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>24</b></span> |
 | [Administração Pública](../../temas/administracao-publica/) | <span class="valor">20,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>131</b></span> |
+| [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) | <span class="valor">16,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>49</b></span> |
 | [Direito Penal e Processual Penal](../../temas/direito-penal-e-processual-penal/) | <span class="valor">16,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>25</b></span> |
-| [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) | <span class="valor">14,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>48</b></span> |
 {: .t-temas}
 
 <span class="aviso-n">amostra pequena</span> marca temas com menos de
@@ -130,9 +130,9 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 431 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 432 votações
 - [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 393 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 542 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 544 votações
 - [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 505 votações
 
 ## O que disse em plenário
