@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Márcio Biolchi — Coesão com o próprio partido, Mérito"
-description: "A decomposição completa do número de Márcio Biolchi: 419 votações em 21 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Márcio Biolchi: 420 votações em 21 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Márcio Biolchi: 419 vota�
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>90,5%</b> é <b>379</b> coincidências em
-<b>419</b> votações computáveis — as outras 40 estão
+<p><b>90,5%</b> é <b>380</b> coincidências em
+<b>420</b> votações computáveis — as outras 40 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>21 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,7 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 09 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485. | Maioria do partido: sim (28 sim / 4 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2662639-49](../../../../votacoes/2662639-49/) |
 | 04 dez 2026 | Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. | Maioria do partido: sim (32 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2458742-130](../../../../votacoes/2458742-130/) |
 | 04 dez 2026 | Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. | Maioria do partido: sim (33 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2458742-137](../../../../votacoes/2458742-137/) |
 | 03 dez 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. | Maioria do partido: sim (29 sim / 6 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2562481-46](../../../../votacoes/2562481-46/) |
@@ -44,7 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 17 jun 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 4.133, de 2023, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 308; Não: 129; Abstenção: 1; Total: 438. | Maioria do partido: sim (25 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2382675-97](../../../../votacoes/2382675-97/) |
 | 17 jun 2026 | Mantido o texto. Sim: 285; Não: 106; Abstenção: 1; Total: 392. | Maioria do partido: sim (22 sim / 4 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [947810-85](../../../../votacoes/947810-85/) |
 | 16 jun 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei Complementar nº 337, de 2017, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Sim: 417; Não: 19; Total: 436. | Maioria do partido: sim (29 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2122125-115](../../../../votacoes/2122125-115/) |
-| 28 mai 2026 | Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472. | Maioria do partido: sim (31 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2351506-102](../../../../votacoes/2351506-102/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

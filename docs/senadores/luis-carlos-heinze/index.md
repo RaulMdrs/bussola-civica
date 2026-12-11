@@ -11,9 +11,9 @@ description: "Como Luis Carlos Heinze vota no Senado: coesão com o próprio par
 
 <div class="interrompe">
 <h4>Não compare estes números com os dos deputados</h4>
-<p>O Senado tem outro universo: <b>124 votações abertas</b> no
-período, contra 1.149 nominais da Câmara, porque
-<b>66% das votações do Senado são secretas</b> — nelas a origem
+<p>O Senado tem outro universo: <b>129 votações abertas</b> no
+período, contra 1.153 nominais da Câmara, porque
+<b>65% das votações do Senado são secretas</b> — nelas a origem
 confirma que o senador votou, não como.</p>
 </div>
 
@@ -28,7 +28,7 @@ por conta própria, que é o que este projeto não faz. Aqui existe um eixo só.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">85,9%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">85 <span>votações computáveis</span></span><span class="n-detalhe">124 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">84,4%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">90 <span>votações computáveis</span></span><span class="n-detalhe">129 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 Não há recorte entre mérito e procedimental aqui: a regra que separa os
@@ -41,6 +41,24 @@ Amostra das votações em que o voto divergiu da maioria do próprio partido.
 As descrições são o texto original da fonte oficial.
 
 <blockquote class="evidencia">
+<span class="data">10 dez 2026</span>
+<div class="corpo">
+<p>Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques.</p>
+<p class="referencia">Maioria do partido: sim (5 sim / 1 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7128">Ver votação na fonte oficial</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia">
+<span class="data">09 dez 2026</span>
+<div class="corpo">
+<p>Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria.</p>
+<p class="referencia">Maioria do partido: sim (4 sim / 3 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7125">Ver votação na fonte oficial</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia">
 <span class="data">18 nov 2026</span>
 <div class="corpo">
 <p>Votação nominal da Emenda nº 40 ao Projeto de Lei Complementar nº 299, de 2026, destacada.</p>
@@ -49,27 +67,9 @@ As descrições são o texto original da fonte oficial.
 </div>
 </blockquote>
 
-<blockquote class="evidencia">
-<span class="data">18 nov 2026</span>
-<div class="corpo">
-<p>Votação nominal do Art. 6º-F da Lei Complementar nº 200, de 2023, constante do art. 1º do Substitutivo ao PLP nº 299/2026, destacado.</p>
-<p class="referencia">Maioria do partido: nao (2 sim / 5 não entre os pares) — voto registrado: <b>sim</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7119">Ver votação na fonte oficial</a>
-</div>
-</blockquote>
-
-<blockquote class="evidencia">
-<span class="data">12 ago 2026</span>
-<div class="corpo">
-<p>Votação nominal do Art. 13 do Projeto de Lei Complementar nº 114, de 2026, destacado.</p>
-<p class="referencia">Maioria do partido: sim (3 sim / 1 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7103">Ver votação na fonte oficial</a>
-</div>
-</blockquote>
-
 ### A conta inteira
 
-- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 85 votações,
+- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 90 votações,
   coincidências inclusive
 
 ## O que disse em plenário

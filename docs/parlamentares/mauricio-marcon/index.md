@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">28,5%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">432 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">20,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">393 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">52,9%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">544 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">45,1%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">505 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">28,3%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">435 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">20,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">394 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">53,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">547 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">45,3%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">506 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -69,29 +69,29 @@ oficial, reproduzido sem edição — é o que torna o dado conferível.
 ### <span class="eixo-gov">Divergências da orientação do Governo</span>
 
 <blockquote class="evidencia">
-<span class="data">03 dez 2026</span>
+<span class="data">10 dez 2026</span>
 <div class="corpo">
-<p>Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. <span class="placar">Sim: 311; Não: 160; Abstenção: 2; Total: 473.</span></p>
+<p>Aprovada a Preferência. <span class="placar">Sim: 339; Não: 102; Total: 441.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-46">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">02 dez 2026</span>
+<span class="data">10 dez 2026</span>
 <div class="corpo">
-<p>Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. <span class="placar">Sim: 295; Não: 114; Abstenção: 1; Total: 410.</span></p>
+<p>Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. <span class="placar">Sim: 356; Não: 116; Abstenção: 3; Total: 475.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2636164-37">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">02 dez 2026</span>
+<span class="data">09 dez 2026</span>
 <div class="corpo">
-<p>Mantido o texto. <span class="placar">Sim: 289; Não: 128; Total: 417.</span></p>
+<p>Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. <span class="placar">Sim: 361; Não: 122; Abstenção: 2; Total: 485.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2341099-79">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
@@ -130,14 +130,14 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 432 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 393 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 544 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 505 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 435 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 394 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 547 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 506 votações
 
 ## O que disse em plenário
 
-São **272 discursos** coletados no período, dos quais **247 substantivos** — os outros 25 são
+São **273 discursos** coletados no período, dos quais **248 substantivos** — os outros 25 são
 orientação de bancada e registro de presença, que a classificação separa do perfil e
 **não descarta**: estão nas páginas por ano, na íntegra.
 
@@ -146,6 +146,15 @@ O texto integral não é reproduzido aqui — o link de cada discurso leva à
 fonte que o publicou.
 
 ### Os 5 mais recentes
+
+<blockquote class="evidencia discurso" id="d-6781">
+<span class="data">08 dez 2026 · 17:28</span>
+<div class="corpo">
+<p class="tipo">BREVES COMUNICAÇÕES</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-6728">
 <span class="data">23 nov 2026 · 23:16</span>
@@ -183,20 +192,11 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-4336">
-<span class="data">01 jul 2026 · 17:40</span>
-<div class="corpo">
-<p class="tipo">COMO LÍDER</p>
-<p>O Deputado criticou o Projeto de Lei nº 896, de 2023, que altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia, o qual poderia criminalizar padres e pastores por citações bíblicas, além de punir falas sobre mulheres com pena elevada. Também afirmou que a pauta desviou a Câmara de temas como a renegociação das dívidas dos agricultores do Rio Grande do Sul e o aumento de pena para crimes sexuais. Ademais, acusou a Esquerda de atacar religião e família, contestou votos do PSOL e do PT em matéria penal e rejeitou apoio à proposta.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/220550/discursos">Ver na API da Câmara</a>
-</div>
-</blockquote>
-
 ### Todos, por ano
 
 | Ano | Discursos | Substantivos |
 |---|---:|---:|
-| [2026](discursos/2026/) | <span class="n"><b>23</b></span> | 22 |
+| [2026](discursos/2026/) | <span class="n"><b>24</b></span> | 23 |
 | [2025](discursos/2025/) | <span class="n"><b>71</b></span> | 66 |
 | [2024](discursos/2024/) | <span class="n"><b>69</b></span> | 62 |
 | [2023](discursos/2023/) | <span class="n"><b>109</b></span> | 97 |

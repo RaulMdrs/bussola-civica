@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Paulo Paim — Coesão com o próprio partido, Todas as votações abertas (página 4)"
-description: "A decomposição completa do número de Paulo Paim: 114 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 61ª à 80ª."
+description: "A decomposição completa do número de Paulo Paim: 118 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 61ª à 80ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Paulo Paim: 114 votações
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>93,9%</b> é <b>107</b> coincidências em
-<b>114</b> votações computáveis — as outras 7 estão
+<p><b>94,1%</b> é <b>111</b> coincidências em
+<b>118</b> votações computáveis — as outras 7 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>6 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>61ª</b> à
@@ -25,6 +25,10 @@ da mais recente para a mais antiga. Esta traz da <b>61ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 19 dez 2024 | Votação nominal do §11 do art. 37 da CF, constante da Emenda nº1 à Proposta de Emenda à Constituição 54/2024, destacado. | Maioria do partido: nao (0 sim / 7 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6915](../../../../../votacoes/6915/) |
+| 19 dez 2024 | Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024 (2º Turno). | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6916](../../../../../votacoes/6916/) |
+| 19 dez 2024 | Votação nominal do Projeto de Lei nº 4.614, de 2024, nos termos do parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6917](../../../../../votacoes/6917/) |
+| 18 dez 2024 | Votação nominal do Projeto de Lei Complementar nº 92, de 2024, nos termos do parecer. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6908](../../../../../votacoes/6908/) |
 | 18 dez 2024 | Votação nominal da Emenda nº 1 ao Projeto de Lei nº 4.932, de 2024, destacada. | Maioria do partido: nao (0 sim / 8 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6909](../../../../../votacoes/6909/) |
 | 17 dez 2024 | Votação nominal do Substitutivo da Câmara dos Deputados ao Projeto de Lei Complementar nº 121/2024, nos termos do parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6905](../../../../../votacoes/6905/) |
 | 17 dez 2024 | Votação nominal do Projeto de Lei Complementar nº 143, de 2024, nos termos do parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6906](../../../../../votacoes/6906/) |
@@ -41,10 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>61ª</b> à
 | 03 jul 2024 | Votação nominal da Emenda nº 26 ao Projeto de Lei nº 2.308, de 2023, destacada. | Maioria do partido: nao (0 sim / 7 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6849](../../../../../votacoes/6849/) |
 | 02 jul 2024 | Votação nominal do Projeto de Lei Complementar nº 72, de 2024, e Emenda nº 2. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6848](../../../../../votacoes/6848/) |
 | 22 mai 2024 | Votação nominal do Requerimento nº 369, de 2024, do Senador Flávio Bolsonaro, que solicita a preferência para a votação da Emenda n° 23 (Substitutivo) em relação à Emenda nº 13 (Substitutivo). | Maioria do partido: nao (0 sim / 7 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [6834](../../../../../votacoes/6834/) |
-| 15 mai 2024 | Votação nominal do Projeto de Lei Complementar nº 85, de 2024, nos termos do parecer, ressalvado o destaque. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6831](../../../../../votacoes/6831/) |
-| 15 mai 2024 | Votação nominal da Emenda nº 1 ao Projeto de Lei Complementar nº 85, de 2024, destacada. | Maioria do partido: nao (0 sim / 7 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6832](../../../../../votacoes/6832/) |
-| 08 mai 2024 | Votação nominal do Projeto de Lei Complementar nº 233, de 2023, nos termos do parecer, ressalvados os destaques. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6827](../../../../../votacoes/6827/) |
-| 08 mai 2024 | Votação nominal do art. 27 do Projeto de Lei Complementar nº 233, de 2023, destacado. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6828](../../../../../votacoes/6828/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

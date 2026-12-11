@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Afonso Hamm — Coesão com o próprio partido, Procedimental"
-description: "A decomposição completa do número de Afonso Hamm: 393 votações em 20 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Afonso Hamm: 394 votações em 20 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Afonso Hamm: 393 votaçõe
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>66,9%</b> é <b>263</b> coincidências em
-<b>393</b> votações computáveis — as outras 130 estão
+<p><b>66,8%</b> é <b>263</b> coincidências em
+<b>394</b> votações computáveis — as outras 131 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>20 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,7 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 08 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475. | Maioria do partido: sim (29 sim / 12 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2662802-8](../../../../votacoes/2662802-8/) |
 | 03 dez 2026 | Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. | Maioria do partido: nao (11 sim / 25 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2562481-42](../../../../votacoes/2562481-42/) |
 | 02 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387. | Maioria do partido: sim (25 sim / 8 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2659669-7](../../../../votacoes/2659669-7/) |
 | 02 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426. | Maioria do partido: sim (36 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2661311-7](../../../../votacoes/2661311-7/) |
@@ -44,7 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 29 abr 2026 | Rejeitado o Recurso nº 7/2026 (art. 58, § 1º c/c art. 132, § 2º, RICD). Sim: 154; Não: 245; Abstenção: 3; Total: 402. | Maioria do partido: nao (2 sim / 30 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2617164-10](../../../../votacoes/2617164-10/) |
 | 28 abr 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 330; Não: 104; Total: 434. | Maioria do partido: sim (40 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2618104-8](../../../../votacoes/2618104-8/) |
 | 22 abr 2026 | Rejeitado o Requerimento. Sim: 117; Não: 278; Total: 395. | Maioria do partido: nao (8 sim / 27 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2368697-38](../../../../votacoes/2368697-38/) |
-| 22 abr 2026 | Rejeitado o Requerimento. Sim: 120; Não: 270; Total: 390. | Maioria do partido: nao (6 sim / 30 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2368697-43](../../../../votacoes/2368697-43/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

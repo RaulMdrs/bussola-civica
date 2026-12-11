@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Alceu Moreira — Coesão com o próprio partido, Procedimental"
-description: "A decomposição completa do número de Alceu Moreira: 429 votações em 22 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Alceu Moreira: 430 votações em 22 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Alceu Moreira: 429 votaç�
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>73,0%</b> é <b>313</b> coincidências em
-<b>429</b> votações computáveis — as outras 116 estão
+<p><b>72,8%</b> é <b>313</b> coincidências em
+<b>430</b> votações computáveis — as outras 117 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>22 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,7 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 08 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475. | Maioria do partido: sim (28 sim / 4 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2662802-8](../../../../votacoes/2662802-8/) |
 | 03 dez 2026 | Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. | Maioria do partido: nao (6 sim / 27 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2562481-42](../../../../votacoes/2562481-42/) |
 | 02 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387. | Maioria do partido: sim (11 sim / 7 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2659669-7](../../../../votacoes/2659669-7/) |
 | 02 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426. | Maioria do partido: sim (27 sim / 2 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2661311-7](../../../../votacoes/2661311-7/) |
@@ -44,7 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 27 mai 2026 | Aprovado o Requerimento. Sim: 372; Não: 101; Total: 473. | Maioria do partido: sim (31 sim / 2 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2233802-416](../../../../votacoes/2233802-416/) |
 | 26 mai 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426. | Maioria do partido: sim (29 sim / 2 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2626432-8](../../../../votacoes/2626432-8/) |
 | 21 mai 2026 | Rejeitado o Requerimento. Sim: 94; Não: 228; Total: 322. | Maioria do partido: nao (2 sim / 22 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2586587-30](../../../../votacoes/2586587-30/) |
-| 20 mai 2026 | Rejeitado o Requerimento. Sim: 115; Não: 313; Total: 428. | Maioria do partido: nao (6 sim / 19 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2613731-29](../../../../votacoes/2613731-29/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

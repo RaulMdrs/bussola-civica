@@ -7,7 +7,7 @@ description: "Os discursos de Paulo Pimenta em 2026, com o sumário oficial e li
 
 # Discursos de 2026
 
-<p class="subtitulo"><b><a href="../../">Paulo Pimenta</a></b> · PT · 17 discursos em 2026</p>
+<p class="subtitulo"><b><a href="../../">Paulo Pimenta</a></b> · PT · 19 discursos em 2026</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a></p>
 
@@ -16,7 +16,25 @@ description: "Os discursos de Paulo Pimenta em 2026, com o sumário oficial e li
 > neste site: o link de cada discurso leva ao **Diário da Câmara**
 > , onde ele está publicado, ou à **API** quando a origem não o publicou no Diário.
 
-## Substantivos — 16
+## Substantivos — 18
+
+<blockquote class="evidencia discurso" id="d-6791">
+<span class="data">09 dez 2026 · 21:52</span>
+<div class="corpo">
+<p class="tipo">OUTROS</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/74400/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6790">
+<span class="data">08 dez 2026 · 19:16</span>
+<div class="corpo">
+<p class="tipo">COMO LÍDER</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-6745">
 <span class="data">23 nov 2026 · 23:28</span>

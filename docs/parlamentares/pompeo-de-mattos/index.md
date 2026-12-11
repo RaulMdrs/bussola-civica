@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">84,1%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">391 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">85,3%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">339 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">89,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">481 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">90,9%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">449 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">84,3%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">394 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">85,3%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">340 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">89,3%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">484 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">90,9%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">450 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -130,14 +130,14 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 391 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 339 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 481 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 449 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 394 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 340 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 484 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 450 votações
 
 ## O que disse em plenário
 
-São **737 discursos** coletados no período, dos quais **656 substantivos** — os outros 81 são
+São **743 discursos** coletados no período, dos quais **662 substantivos** — os outros 81 são
 orientação de bancada e registro de presença, que a classificação separa do perfil e
 **não descarta**: estão nas páginas por ano, na íntegra.
 
@@ -147,8 +147,8 @@ fonte que o publicou.
 
 ### Os 5 mais recentes
 
-<blockquote class="evidencia discurso" id="d-6737">
-<span class="data">25 nov 2026 · 17:52</span>
+<blockquote class="evidencia discurso" id="d-6789">
+<span class="data">09 dez 2026 · 21:56</span>
 <div class="corpo">
 <p class="tipo">PELA ORDEM</p>
 <p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
@@ -156,17 +156,8 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-6736">
-<span class="data">24 nov 2026 · 18:32</span>
-<div class="corpo">
-<p class="tipo">COMO LÍDER</p>
-<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/73486/discursos">Ver na API da Câmara</a>
-</div>
-</blockquote>
-
-<blockquote class="evidencia discurso" id="d-6735">
-<span class="data">24 nov 2026 · 17:36</span>
+<blockquote class="evidencia discurso" id="d-6788">
+<span class="data">09 dez 2026 · 21:04</span>
 <div class="corpo">
 <p class="tipo">PELA ORDEM</p>
 <p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
@@ -174,21 +165,30 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-6734">
-<span class="data">23 nov 2026 · 23:36</span>
-<div class="corpo">
-<p class="tipo">PELA ORDEM</p>
-<p>O Deputado orientou a bancada na votação do art. 6º-F que consta no art. 1º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico, ressaltando que não há cortes na saúde nem na educação. Questionou os que criticam o ajuste por considerá-lo insuficiente, mas ao mesmo tempo querem reduzi-lo ainda mais. Apontou que o valor do ajuste equivale a apenas poucos dias de juros pagos pelo Brasil para rolar as dívidas.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
-<blockquote class="evidencia discurso" id="d-6733">
-<span class="data">23 nov 2026 · 22:56</span>
+<blockquote class="evidencia discurso" id="d-6787">
+<span class="data">09 dez 2026 · 20:20</span>
 <div class="corpo">
 <p class="tipo">PELA ORDEM</p>
 <p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/73486/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6786">
+<span class="data">08 dez 2026 · 20:52</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6785">
+<span class="data">08 dez 2026 · 20:24</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
 </div>
 </blockquote>
 
@@ -196,7 +196,7 @@ fonte que o publicou.
 
 | Ano | Discursos | Substantivos |
 |---|---:|---:|
-| [2026](discursos/2026/) | <span class="n"><b>98</b></span> | 79 |
+| [2026](discursos/2026/) | <span class="n"><b>104</b></span> | 85 |
 | [2025](discursos/2025/) | <span class="n"><b>222</b></span> | 188 |
 | [2024](discursos/2024/) | <span class="n"><b>150</b></span> | 141 |
 | [2023](discursos/2023/) | <span class="n"><b>267</b></span> | 248 |

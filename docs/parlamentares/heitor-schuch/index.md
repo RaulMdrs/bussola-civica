@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">88,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">293 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">92,1%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">242 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">93,1%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">347 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">94,5%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">307 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">88,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">294 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">92,2%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">243 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">93,1%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">348 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">94,5%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">308 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -130,14 +130,14 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 293 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 242 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 347 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 307 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 294 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 243 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 348 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 308 votações
 
 ## O que disse em plenário
 
-São **131 discursos** coletados no período, dos quais **104 substantivos** — os outros 27 são
+São **132 discursos** coletados no período, dos quais **105 substantivos** — os outros 27 são
 orientação de bancada e registro de presença, que a classificação separa do perfil e
 **não descarta**: estão nas páginas por ano, na íntegra.
 
@@ -146,6 +146,15 @@ O texto integral não é reproduzido aqui — o link de cada discurso leva à
 fonte que o publicou.
 
 ### Os 5 mais recentes
+
+<blockquote class="evidencia discurso" id="d-6774">
+<span class="data">08 dez 2026 · 15:48</span>
+<div class="corpo">
+<p class="tipo">BREVES COMUNICAÇÕES</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-6748">
 <span class="data">02 dez 2026 · 15:20</span>
@@ -183,20 +192,11 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-6608">
-<span class="data">01 set 2026 · 15:28</span>
-<div class="corpo">
-<p class="tipo">PELA ORDEM</p>
-<p>O Deputado saudou a presença do Presidente do Conselho Estadual de Trânsito do Rio Grande do Sul (Cetran-RS), Vilnei Sessim, e dos Vice-Presidentes do Sindicato dos Centros de Formação de Condutores do Estado (SindiCFC), Eduardo Oliveira e Rodimar Dallagnol. Além disso, destacou a importância do Projeto de Lei nº 8.085, de 2014, que propõe alterações no Código de Trânsito Brasileiro, e defendeu a continuidade da atuação dos centros de formação de condutores na educação para o trânsito e na prevenção de acidentes.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/178964/discursos">Ver na API da Câmara</a>
-</div>
-</blockquote>
-
 ### Todos, por ano
 
 | Ano | Discursos | Substantivos |
 |---|---:|---:|
-| [2026](discursos/2026/) | <span class="n"><b>22</b></span> | 20 |
+| [2026](discursos/2026/) | <span class="n"><b>23</b></span> | 21 |
 | [2025](discursos/2025/) | <span class="n"><b>27</b></span> | 25 |
 | [2024](discursos/2024/) | <span class="n"><b>49</b></span> | 28 |
 | [2023](discursos/2023/) | <span class="n"><b>33</b></span> | 31 |

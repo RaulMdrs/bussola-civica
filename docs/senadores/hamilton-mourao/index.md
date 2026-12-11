@@ -11,9 +11,9 @@ description: "Como Hamilton Mourão vota no Senado: coesão com o próprio parti
 
 <div class="interrompe">
 <h4>Não compare estes números com os dos deputados</h4>
-<p>O Senado tem outro universo: <b>124 votações abertas</b> no
-período, contra 1.149 nominais da Câmara, porque
-<b>66% das votações do Senado são secretas</b> — nelas a origem
+<p>O Senado tem outro universo: <b>129 votações abertas</b> no
+período, contra 1.153 nominais da Câmara, porque
+<b>65% das votações do Senado são secretas</b> — nelas a origem
 confirma que o senador votou, não como.</p>
 </div>
 
@@ -28,7 +28,7 @@ por conta própria, que é o que este projeto não faz. Aqui existe um eixo só.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">86,6%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">112 <span>votações computáveis</span></span><span class="n-detalhe">124 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">84,6%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">117 <span>votações computáveis</span></span><span class="n-detalhe">129 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 Não há recorte entre mérito e procedimental aqui: a regra que separa os
@@ -41,35 +41,35 @@ Amostra das votações em que o voto divergiu da maioria do próprio partido.
 As descrições são o texto original da fonte oficial.
 
 <blockquote class="evidencia">
-<span class="data">12 ago 2026</span>
+<span class="data">10 dez 2026</span>
 <div class="corpo">
-<p>Votação nominal do Art. 13 do Projeto de Lei Complementar nº 114, de 2026, destacado.</p>
-<p class="referencia">Maioria do partido: nao (0 sim / 3 não entre os pares) — voto registrado: <b>sim</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7103">Ver votação na fonte oficial</a>
+<p>Votação nominal da Emenda nº 4 (Substitutivo) à PEC nº 26/2026, nos termos do parecer, com as adequações redacionais do Relator (1º Turno).</p>
+<p class="referencia">Maioria do partido: sim (4 sim / 0 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7126">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">17 dez 2025</span>
+<span class="data">10 dez 2026</span>
 <div class="corpo">
-<p>Votação nominal do Art. 7º do Projeto de Lei Complementar nº 128, de 2025, destacado.</p>
-<p class="referencia">Maioria do partido: sim (2 sim / 1 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7043">Ver votação na fonte oficial</a>
+<p>Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer da Comissão Diretora (2º Turno).</p>
+<p class="referencia">Maioria do partido: sim (4 sim / 1 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7127">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">03 dez 2025</span>
+<span class="data">09 dez 2026</span>
 <div class="corpo">
-<p>Votação nominal da Emenda nº 1 (Substitutivo) ao Projeto de Lei Complementar nº 163, de 2025, nos termos do parecer.</p>
-<p class="referencia">Maioria do partido: sim (2 sim / 1 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7030">Ver votação na fonte oficial</a>
+<p>Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria.</p>
+<p class="referencia">Maioria do partido: sim (3 sim / 2 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7125">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 ### A conta inteira
 
-- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 112 votações,
+- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 117 votações,
   coincidências inclusive
 
 ## O que disse em plenário

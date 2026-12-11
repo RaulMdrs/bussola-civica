@@ -7,7 +7,7 @@ description: "Os discursos de Afonso Motta em 2026, com o sumário oficial e lin
 
 # Discursos de 2026
 
-<p class="subtitulo"><b><a href="../../">Afonso Motta</a></b> · PDT · 5 discursos em 2026</p>
+<p class="subtitulo"><b><a href="../../">Afonso Motta</a></b> · PDT · 6 discursos em 2026</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
@@ -16,7 +16,16 @@ description: "Os discursos de Afonso Motta em 2026, com o sumário oficial e lin
 > neste site: o link de cada discurso leva ao **Diário da Câmara**
 > , onde ele está publicado, ou à **API** quando a origem não o publicou no Diário.
 
-## Substantivos — 2
+## Substantivos — 3
+
+<blockquote class="evidencia discurso" id="d-6773">
+<span class="data">09 dez 2026 · 15:04</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/178835/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-2501">
 <span class="data">10 fev 2026 · 21:24</span>

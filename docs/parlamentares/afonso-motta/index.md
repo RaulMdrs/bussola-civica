@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">85,6%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">403 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">88,5%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">364 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">92,0%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">498 <span>votações computáveis</span></span><span class="n-detalhe">596 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">94,9%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">473 <span>votações computáveis</span></span><span class="n-detalhe">543 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">85,7%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">406 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">88,5%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">365 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">92,0%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">501 <span>votações computáveis</span></span><span class="n-detalhe">599 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">94,9%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">474 <span>votações computáveis</span></span><span class="n-detalhe">544 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -130,14 +130,14 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 403 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 364 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 498 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 473 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 406 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 365 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 501 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 474 votações
 
 ## O que disse em plenário
 
-São **95 discursos** coletados no período, dos quais **54 substantivos** — os outros 41 são
+São **96 discursos** coletados no período, dos quais **55 substantivos** — os outros 41 são
 orientação de bancada e registro de presença, que a classificação separa do perfil e
 **não descarta**: estão nas páginas por ano, na íntegra.
 
@@ -146,6 +146,15 @@ O texto integral não é reproduzido aqui — o link de cada discurso leva à
 fonte que o publicou.
 
 ### Os 5 mais recentes
+
+<blockquote class="evidencia discurso" id="d-6773">
+<span class="data">09 dez 2026 · 15:04</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/178835/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-2501">
 <span class="data">10 fev 2026 · 21:24</span>
@@ -183,20 +192,11 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-2492">
-<span class="data">29 out 2025 · 12:56</span>
-<div class="corpo">
-<p class="tipo">PELA ORDEM</p>
-<p>O Deputado agradeceu aos Deputados Carlos Zarattini e Julio Lopes pelas contribuições ao Projeto de Lei nº 892, de 2025, que trata da prorrogação e fortalecimento do Regime Especial da Indústria Química. Ressaltou que a proposta tem impacto direto na industrialização, na geração de empregos e no crescimento do PIB nacional, sendo essencial para o desenvolvimento da economia brasileira. Ademais, destacou a importância da união dos partidos, inclusive da Oposição, em torno de uma agenda de fortalecimento da indústria nacional e reafirmou que a medida representa um avanço estratégico para o setor químico do País.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=30%2F10%2F2025&amp;txPagina=148&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
 ### Todos, por ano
 
 | Ano | Discursos | Substantivos |
 |---|---:|---:|
-| [2026](discursos/2026/) | <span class="n"><b>5</b></span> | 2 |
+| [2026](discursos/2026/) | <span class="n"><b>6</b></span> | 3 |
 | [2025](discursos/2025/) | <span class="n"><b>38</b></span> | 17 |
 | [2024](discursos/2024/) | <span class="n"><b>30</b></span> | 16 |
 | [2023](discursos/2023/) | <span class="n"><b>22</b></span> | 19 |

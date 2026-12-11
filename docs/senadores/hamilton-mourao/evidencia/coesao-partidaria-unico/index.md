@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Hamilton Mourão — Coesão com o próprio partido, Todas as votações abertas"
-description: "A decomposição completa do número de Hamilton Mourão: 112 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Hamilton Mourão: 117 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Hamilton Mourão: 112 vota
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>86,6%</b> é <b>97</b> coincidências em
-<b>112</b> votações computáveis — as outras 15 estão
+<p><b>84,6%</b> é <b>99</b> coincidências em
+<b>117</b> votações computáveis — as outras 18 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>6 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,11 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 10 dez 2026 | Votação nominal da Emenda nº 4 (Substitutivo) à PEC nº 26/2026, nos termos do parecer, com as adequações redacionais do Relator (1º Turno). | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [7126](../../../../votacoes/7126/) |
+| 10 dez 2026 | Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer da Comissão Diretora (2º Turno). | Maioria do partido: sim (4 sim / 1 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [7127](../../../../votacoes/7127/) |
+| 10 dez 2026 | Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques. | Maioria do partido: nao (2 sim / 3 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7128](../../../../votacoes/7128/) |
+| 09 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 80, de 2026, nos termos do parecer. | Maioria do partido: sim (5 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7124](../../../../votacoes/7124/) |
+| 09 dez 2026 | Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria. | Maioria do partido: sim (3 sim / 2 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [7125](../../../../votacoes/7125/) |
 | 18 nov 2026 | Votação nominal da Emenda nº 40 ao Projeto de Lei Complementar nº 299, de 2026, destacada. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7117](../../../../votacoes/7117/) |
 | 18 nov 2026 | Votação nominal do Art. 6º do Substitutivo ao Projeto de Lei Complementar nº 299, de 2026, destacado. | Maioria do partido: nao (1 sim / 4 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7118](../../../../votacoes/7118/) |
 | 18 nov 2026 | Votação nominal do Art. 6º-F da Lei Complementar nº 200, de 2023, constante do art. 1º do Substitutivo ao PLP nº 299/2026, destacado. | Maioria do partido: nao (1 sim / 4 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7119](../../../../votacoes/7119/) |
@@ -40,11 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 27 mai 2026 | Votação nominal do Projeto de Lei Complementar nº 11, de 2026. | Maioria do partido: sim (5 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7091](../../../../votacoes/7091/) |
 | 25 mar 2026 | Votação nominal do Projeto de Lei Complementar n° 6, de 2024. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7052](../../../../votacoes/7052/) |
 | 24 mar 2026 | Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7050](../../../../votacoes/7050/) |
-| 24 mar 2026 | Votação nominal do Projeto de Lei Complementar nº 77, de 2026, nos termos do parecer. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7051](../../../../votacoes/7051/) |
-| 25 fev 2026 | Votação nominal do Projeto de Lei Complementar nº 14, de 2026, nos termos do parecer. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7049](../../../../votacoes/7049/) |
-| 24 fev 2026 | Votação nominal da Emenda nº 5 (Substitutivo) à Proposta de Emenda à Constituição nº 22, de 2025, nos termos do parecer de Plenário (1º Turno). | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7047](../../../../votacoes/7047/) |
-| 24 fev 2026 | Votação nominal da Proposta de Emenda à Constituição nº 22, de 2025, nos termos do parecer da Comissão Diretora (2º Turno). | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7048](../../../../votacoes/7048/) |
-| 17 dez 2025 | Votação nominal do Projeto de Lei nº 2.162, de 2023, nos termos do parecer. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7041](../../../../votacoes/7041/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

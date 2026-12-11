@@ -7,7 +7,7 @@ description: "Os discursos de Mauricio Marcon em 2026, com o sumário oficial e 
 
 # Discursos de 2026
 
-<p class="subtitulo"><b><a href="../../">Mauricio Marcon</a></b> · PL · 23 discursos em 2026</p>
+<p class="subtitulo"><b><a href="../../">Mauricio Marcon</a></b> · PL · 24 discursos em 2026</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
@@ -16,7 +16,16 @@ description: "Os discursos de Mauricio Marcon em 2026, com o sumário oficial e 
 > neste site: o link de cada discurso leva ao **Diário da Câmara**
 > , onde ele está publicado, ou à **API** quando a origem não o publicou no Diário.
 
-## Substantivos — 22
+## Substantivos — 23
+
+<blockquote class="evidencia discurso" id="d-6781">
+<span class="data">08 dez 2026 · 17:28</span>
+<div class="corpo">
+<p class="tipo">BREVES COMUNICAÇÕES</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-6728">
 <span class="data">23 nov 2026 · 23:16</span>

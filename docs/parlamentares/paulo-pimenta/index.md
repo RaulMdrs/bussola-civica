@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">97,3%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">221 <span>votações computáveis</span></span><span class="n-detalhe">297 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">97,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">167 <span>votações computáveis</span></span><span class="n-detalhe">271 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">98,1%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">269 <span>votações computáveis</span></span><span class="n-detalhe">297 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">98,8%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">240 <span>votações computáveis</span></span><span class="n-detalhe">271 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">97,3%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">224 <span>votações computáveis</span></span><span class="n-detalhe">300 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">97,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">168 <span>votações computáveis</span></span><span class="n-detalhe">272 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">98,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">272 <span>votações computáveis</span></span><span class="n-detalhe">300 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">98,8%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">241 <span>votações computáveis</span></span><span class="n-detalhe">272 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -130,14 +130,14 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 221 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 167 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 269 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 240 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 224 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 168 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 272 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 241 votações
 
 ## O que disse em plenário
 
-São **24 discursos** coletados no período, dos quais **21 substantivos** — os outros 3 são
+São **26 discursos** coletados no período, dos quais **23 substantivos** — os outros 3 são
 orientação de bancada, que a classificação separa do perfil e
 **não descarta**: estão nas páginas por ano, na íntegra.
 
@@ -146,6 +146,24 @@ O texto integral não é reproduzido aqui — o link de cada discurso leva à
 fonte que o publicou.
 
 ### Os 5 mais recentes
+
+<blockquote class="evidencia discurso" id="d-6791">
+<span class="data">09 dez 2026 · 21:52</span>
+<div class="corpo">
+<p class="tipo">OUTROS</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/74400/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6790">
+<span class="data">08 dez 2026 · 19:16</span>
+<div class="corpo">
+<p class="tipo">COMO LÍDER</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-6745">
 <span class="data">23 nov 2026 · 23:28</span>
@@ -174,29 +192,11 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-6742">
-<span class="data">23 nov 2026 · 20:40</span>
-<div class="corpo">
-<p class="tipo">PELA ORDEM</p>
-<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
-<blockquote class="evidencia discurso" id="d-6741">
-<span class="data">23 nov 2026 · 19:32</span>
-<div class="corpo">
-<p class="tipo">PELA ORDEM</p>
-<p>O Deputado defendeu a aprovação do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico (ajuste fiscal).&amp;nbsp;Em seguida, reafirmou a confiança do povo brasileiro no Presidente Lula e argumentou que a proposta garantiria, no Orçamento de 2027, o Desenrola, o novo PIX do MEI, a universalização do Pé-de-Meia, o aumento do Bolsa Família e a manutenção de subsídios para gasolina e óleo diesel, caracterizando-a como medida de defesa da economia e de compromisso com o povo brasileiro.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
 ### Todos, por ano
 
 | Ano | Discursos | Substantivos |
 |---|---:|---:|
-| [2026](discursos/2026/) | <span class="n"><b>17</b></span> | 16 |
+| [2026](discursos/2026/) | <span class="n"><b>19</b></span> | 18 |
 | [2025](discursos/2025/) | <span class="n"><b>7</b></span> | 5 |
 {: .t-anos}
 

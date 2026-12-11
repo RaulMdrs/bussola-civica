@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">53,5%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">198 <span>votações computáveis</span></span><span class="n-detalhe">362 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">40,3%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">149 <span>votações computáveis</span></span><span class="n-detalhe">334 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">70,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">255 <span>votações computáveis</span></span><span class="n-detalhe">362 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">61,2%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">209 <span>votações computáveis</span></span><span class="n-detalhe">334 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">53,5%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">198 <span>votações computáveis</span></span><span class="n-detalhe">365 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">40,0%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">150 <span>votações computáveis</span></span><span class="n-detalhe">335 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">70,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">255 <span>votações computáveis</span></span><span class="n-detalhe">365 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">61,0%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">210 <span>votações computáveis</span></span><span class="n-detalhe">335 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -131,9 +131,9 @@ votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
 - [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 198 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 149 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 150 votações
 - [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 255 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 209 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 210 votações
 
 ## O que disse em plenário
 

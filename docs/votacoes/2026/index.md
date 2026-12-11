@@ -2,17 +2,26 @@
 layout: default
 kind: indice
 title: "Votações de 2026"
-description: "As 166 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
+description: "As 175 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
 ---
 
 # Votações de 2026
 
-<p class="subtitulo">166 votações com voto individual recuperável.</p>
+<p class="subtitulo">175 votações com voto individual recuperável.</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
 | Data | Votação | Casa | Chamada |
 |---|---|---|---|
+| 10 dez 2026 | [Aprovada a Preferência.](../2119881-410/) | <span class="escopo">Câmara</span> | aprovada |
+| 10 dez 2026 | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvad](../2119881-412/) | <span class="escopo">Câmara</span> | aprovada |
+| 10 dez 2026 | [Votação nominal da Emenda nº 4 (Substitutivo) à PEC nº 26/2026, nos termos do parecer, com](../7126/) | <span class="escopo">Senado</span> | rejeitada |
+| 10 dez 2026 | [Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer](../7127/) | <span class="escopo">Senado</span> | rejeitada |
+| 10 dez 2026 | [Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os](../7128/) | <span class="escopo">Senado</span> | rejeitada |
+| 09 dez 2026 | [Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comis](../2662639-49/) | <span class="escopo">Câmara</span> | aprovada |
+| 09 dez 2026 | [Votação nominal do Projeto de Lei Complementar nº 80, de 2026, nos termos do parecer.](../7124/) | <span class="escopo">Senado</span> | rejeitada |
+| 09 dez 2026 | [Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário espec](../7125/) | <span class="escopo">Senado</span> | rejeitada |
+| 08 dez 2026 | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).](../2662802-8/) | <span class="escopo">Câmara</span> | aprovada |
 | 04 dez 2026 | [Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de ](../2458742-130/) | <span class="escopo">Câmara</span> | aprovada |
 | 04 dez 2026 | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024.](../2458742-137/) | <span class="escopo">Câmara</span> | aprovada |
 | 03 dez 2026 | [Rejeitado o Requerimento.](../2562481-42/) | <span class="escopo">Câmara</span> | rejeitada |

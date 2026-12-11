@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Paulo Paim — Coesão com o próprio partido, Todas as votações abertas (página 6)"
-description: "A decomposição completa do número de Paulo Paim: 114 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 101ª à 114ª."
+description: "A decomposição completa do número de Paulo Paim: 118 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 101ª à 118ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,12 +11,12 @@ description: "A decomposição completa do número de Paulo Paim: 114 votações
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>93,9%</b> é <b>107</b> coincidências em
-<b>114</b> votações computáveis — as outras 7 estão
+<p><b>94,1%</b> é <b>111</b> coincidências em
+<b>118</b> votações computáveis — as outras 7 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>6 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>101ª</b> à
-<b>114ª</b>.</p>
+<b>118ª</b>.</p>
 </div>
 
 > **Coincidiu e divergiu não são acerto e erro.** São o que a conta mede:
@@ -25,6 +25,10 @@ da mais recente para a mais antiga. Esta traz da <b>101ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 21 nov 2023 | Votação nominal do Requerimento nº 1.039, de 2023, de Líderes, solicitando calendário especial para a PEC nº 8/2021. | Maioria do partido: nao (0 sim / 6 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6779](../../../../../votacoes/6779/) |
+| 14 nov 2023 | Votação nominal do Projeto de Lei Complementar nº 205, de 2023, nos termos do Parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6778](../../../../../votacoes/6778/) |
+| 07 nov 2023 | Votação nominal do RQS 988/2023, que solicita calendário especial para a Proposta de Emenda à Constituição nº 45, de 2019. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6772](../../../../../votacoes/6772/) |
+| 01 nov 2023 | Votação nominal do art. 34 do Projeto de Lei nº 4.426, de 2023, destacado. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6769](../../../../../votacoes/6769/) |
 | 10 out 2023 | Votação nominal da Emenda nº 1 (Substitutivo) ao Projeto de Lei nº 2.721, de 2023, nos termos do Parecer. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6760](../../../../../votacoes/6760/) |
 | 04 out 2023 | Votação nominal do Projeto de Lei Complementar nº 136, de 2023, nos termos dos pareceres. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6759](../../../../../votacoes/6759/) |
 | 27 set 2023 | Votação nominal do Requerimento nº 31, de 2023, da CCJ - Solicita urgência para o PL nº 2.903/2023. | Maioria do partido: nao (0 sim / 5 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6755](../../../../../votacoes/6755/) |

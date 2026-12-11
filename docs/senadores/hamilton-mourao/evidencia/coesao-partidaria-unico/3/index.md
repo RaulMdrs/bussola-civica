@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Hamilton Mourão — Coesão com o próprio partido, Todas as votações abertas (página 3)"
-description: "A decomposição completa do número de Hamilton Mourão: 112 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 41ª à 60ª."
+description: "A decomposição completa do número de Hamilton Mourão: 117 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 41ª à 60ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Hamilton Mourão: 112 vota
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>86,6%</b> é <b>97</b> coincidências em
-<b>112</b> votações computáveis — as outras 15 estão
+<p><b>84,6%</b> é <b>99</b> coincidências em
+<b>117</b> votações computáveis — as outras 18 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>6 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>41ª</b> à
@@ -25,6 +25,11 @@ da mais recente para a mais antiga. Esta traz da <b>41ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 02 set 2025 | Votação nominal da Proposta de Emenda à Constituição nº 66, de 2023 (2º turno). | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7009](../../../../../votacoes/7009/) |
+| 16 jul 2025 | Votação nominal do Projeto de Lei Complementar nº 234, de 2024, nos termos do parecer. | Maioria do partido: sim (2 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6964](../../../../../votacoes/6964/) |
+| 16 jul 2025 | Votação nominal da PEC nº 66/2023, nos termos do parecer, ressalvados os destaques (1º turno). | Maioria do partido: sim (2 sim / 1 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [6965](../../../../../votacoes/6965/) |
+| 02 jul 2025 | Votação nominal do Projeto de Lei Complementar nº 167, de 2024, nos termos do parecer de Plenário. | Maioria do partido: sim (2 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6955](../../../../../votacoes/6955/) |
+| 25 jun 2025 | (Votação nominal do Requerimento nº 451, de 2025, que solicita urgência para o Projeto de Lei Complementar nº 177, de 2023). | Maioria do partido: nao (1 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6950](../../../../../votacoes/6950/) |
 | 25 jun 2025 | Votação nominal do Projeto de Lei Complementar nº 177, de 2023, nos termos do parecer, ressalvado o destaque | Maioria do partido: nao (1 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6951](../../../../../votacoes/6951/) |
 | 25 jun 2025 | Votação nominal da Emenda nº 3 ao Projeto de Lei Complementar nº 177, de 2023, destacada. | Maioria do partido: sim (2 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6952](../../../../../votacoes/6952/) |
 | 25 jun 2025 | Votação nominal do Requerimento nº 451, de 2025, que solicita urgência para o Projeto de Lei Complementar nº 177, de 2023 | Maioria do partido: nao (1 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6953](../../../../../votacoes/6953/) |
@@ -40,11 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>41ª</b> à
 | 19 dez 2024 | Votação nominal da Emenda nº 20 ao Projeto de Lei nº 210, de 2024, destacada. | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6913](../../../../../votacoes/6913/) |
 | 19 dez 2024 | Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024, nos termos do parecer (1º Turno), ressalvado o destaque. | Maioria do partido: nao (0 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6914](../../../../../votacoes/6914/) |
 | 19 dez 2024 | Votação nominal do §11 do art. 37 da CF, constante da Emenda nº1 à Proposta de Emenda à Constituição 54/2024, destacado. | Maioria do partido: sim (2 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6915](../../../../../votacoes/6915/) |
-| 19 dez 2024 | Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024 (2º Turno). | Maioria do partido: nao (0 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6916](../../../../../votacoes/6916/) |
-| 19 dez 2024 | Votação nominal do Projeto de Lei nº 4.614, de 2024, nos termos do parecer. | Maioria do partido: nao (0 sim / 3 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6917](../../../../../votacoes/6917/) |
-| 18 dez 2024 | Votação nominal do Projeto de Lei Complementar nº 92, de 2024, nos termos do parecer. | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6908](../../../../../votacoes/6908/) |
-| 18 dez 2024 | Votação nominal da Emenda nº 1 ao Projeto de Lei nº 4.932, de 2024, destacada. | Maioria do partido: nao (1 sim / 2 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [6909](../../../../../votacoes/6909/) |
-| 17 dez 2024 | Votação nominal do Substitutivo da Câmara dos Deputados ao Projeto de Lei Complementar nº 121/2024, nos termos do parecer. | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6905](../../../../../votacoes/6905/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

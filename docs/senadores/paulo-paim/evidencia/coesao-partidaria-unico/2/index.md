@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Paulo Paim — Coesão com o próprio partido, Todas as votações abertas (página 2)"
-description: "A decomposição completa do número de Paulo Paim: 114 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 21ª à 40ª."
+description: "A decomposição completa do número de Paulo Paim: 118 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 21ª à 40ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Paulo Paim: 114 votações
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>93,9%</b> é <b>107</b> coincidências em
-<b>114</b> votações computáveis — as outras 7 estão
+<p><b>94,1%</b> é <b>111</b> coincidências em
+<b>118</b> votações computáveis — as outras 7 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>6 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>21ª</b> à
@@ -25,6 +25,10 @@ da mais recente para a mais antiga. Esta traz da <b>21ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 24 fev 2026 | Votação nominal da Emenda nº 5 (Substitutivo) à Proposta de Emenda à Constituição nº 22, de 2025, nos termos do parecer de Plenário (1º Turno). | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7047](../../../../../votacoes/7047/) |
+| 24 fev 2026 | Votação nominal da Proposta de Emenda à Constituição nº 22, de 2025, nos termos do parecer da Comissão Diretora (2º Turno). | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7048](../../../../../votacoes/7048/) |
+| 17 dez 2025 | Votação nominal do Projeto de Lei nº 2.162, de 2023, nos termos do parecer. | Maioria do partido: nao (0 sim / 8 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7041](../../../../../votacoes/7041/) |
+| 17 dez 2025 | Votação nominal do Projeto de Lei Complementar nº 128, de 2025, nos termos do parecer, ressalvado o destaque. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7042](../../../../../votacoes/7042/) |
 | 17 dez 2025 | Votação nominal do Art. 7º do Projeto de Lei Complementar nº 128, de 2025, destacado. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7043](../../../../../votacoes/7043/) |
 | 17 dez 2025 | Solicita urgência para o Projeto de Lei nº 2.234, de 2022 | Maioria do partido: nao (1 sim / 4 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7046](../../../../../votacoes/7046/) |
 | 10 dez 2025 | Votação nominal da Emenda nº 117 (Substitutivo) ao Projeto de Lei nº 5.582, de 2025, nos termos do parecer. | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7037](../../../../../votacoes/7037/) |
@@ -41,10 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>21ª</b> à
 | 17 set 2025 | Votação nominal do PLV nº 4, de 2025 e dos pressupostos constitucionais da MPV nº 1.300, de 2025, nos termos do parecer, ressalvados os destaques. | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7011](../../../../../votacoes/7011/) |
 | 02 set 2025 | Votação nominal do PLP nº 192/2023, nos termos dos pareceres, com adequações redacionais do Relator. | Maioria do partido: nao (3 sim / 4 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7007](../../../../../votacoes/7007/) |
 | 02 set 2025 | Votação nominal da Expressão do §19 do art. 165 da Constituição, constante do art. 1º da PEC nº 66/2023, destacada. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7008](../../../../../votacoes/7008/) |
-| 02 set 2025 | Votação nominal da Proposta de Emenda à Constituição nº 66, de 2023 (2º turno). | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7009](../../../../../votacoes/7009/) |
-| 20 ago 2025 | Votação nominal do Projeto de Lei Complementar nº 58, de 2025, nos termos do parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7006](../../../../../votacoes/7006/) |
-| 16 jul 2025 | Votação nominal do Projeto de Lei Complementar nº 234, de 2024, nos termos do parecer. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6964](../../../../../votacoes/6964/) |
-| 16 jul 2025 | Votação nominal da PEC nº 66/2023, nos termos do parecer, ressalvados os destaques (1º turno). | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6965](../../../../../votacoes/6965/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

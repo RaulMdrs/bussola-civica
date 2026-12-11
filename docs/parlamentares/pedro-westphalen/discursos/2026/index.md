@@ -7,7 +7,7 @@ description: "Os discursos de Pedro Westphalen em 2026, com o sumário oficial e
 
 # Discursos de 2026
 
-<p class="subtitulo"><b><a href="../../">Pedro Westphalen</a></b> · PP · 5 discursos em 2026</p>
+<p class="subtitulo"><b><a href="../../">Pedro Westphalen</a></b> · PP · 7 discursos em 2026</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
@@ -16,7 +16,25 @@ description: "Os discursos de Pedro Westphalen em 2026, com o sumário oficial e
 > neste site: o link de cada discurso leva ao **Diário da Câmara**
 > , onde ele está publicado, ou à **API** quando a origem não o publicou no Diário.
 
-## Substantivos — 5
+## Substantivos — 7
+
+<blockquote class="evidencia discurso" id="d-6776">
+<span class="data">09 dez 2026 · 18:56</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/204406/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6775">
+<span class="data">08 dez 2026 · 20:24</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=9%2F12%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-3540">
 <span class="data">10 jun 2026 · 17:28</span>
