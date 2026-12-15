@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 16 abr 2024: Aprovado o Requerimen
 | Resultado | aprovada |
 | Matéria | PL 4364/2020 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · Previdência e Assistência Social · [Saúde](../../temas/saude/) |
+| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) |
 | Orientação do Governo | **bancada liberada** |
 {: .t-docs}
 

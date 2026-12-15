@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 24 abr 2024: Aprovado o Requerimen
 | Resultado | aprovada |
 | Matéria | PL 561/2024 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · Previdência e Assistência Social |
+| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

@@ -16,7 +16,7 @@ description: "Como a bancada gaúcha votou em 19 dez 2024: Mantido o texto. Sim:
 | Placar | Sim: 277; Não: 174; Abstenção: 1; Total: 452. |
 | Matéria | PL 4614/2024 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

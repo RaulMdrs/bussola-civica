@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 03 mar 2026: Aprovado o Requerimen
 | Resultado | aprovada |
 | Matéria | PL 4183/2024 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | Previdência e Assistência Social · [Saúde](../../temas/saude/) |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 

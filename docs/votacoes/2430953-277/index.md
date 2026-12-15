@@ -16,7 +16,7 @@ description: "Como a bancada gaúcha votou em 03 set 2025: Mantido o texto. Sim:
 | Placar | Sim: 266; Não: 86; Total: 352. |
 | Matéria | PL 1546/2024 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Previdência e Assistência Social |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 

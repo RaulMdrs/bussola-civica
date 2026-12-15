@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Giovani Cherini — Coesão com o próprio partido, Procedimental (página 23)"
-description: "A decomposição completa do número de Giovani Cherini: 441 votações em 23 páginas, uma por linha, com link para a fonte. Esta traz da 441ª à 441ª."
+description: "A decomposição completa do número de Giovani Cherini: 442 votações em 23 páginas, uma por linha, com link para a fonte. Esta traz da 441ª à 442ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,12 +11,12 @@ description: "A decomposição completa do número de Giovani Cherini: 441 vota�
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>92,3%</b> é <b>407</b> coincidências em
-<b>441</b> votações computáveis — as outras 34 estão
+<p><b>92,3%</b> é <b>408</b> coincidências em
+<b>442</b> votações computáveis — as outras 34 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>23 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>441ª</b> à
-<b>441ª</b>.</p>
+<b>442ª</b>.</p>
 </div>
 
 > **Coincidiu e divergiu não são acerto e erro.** São o que a conta mede:
@@ -25,6 +25,7 @@ da mais recente para a mais antiga. Esta traz da <b>441ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 14 mar 2023 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 374; não: 27; abstenção: 2; total: 403. | Maioria do partido: sim (72 sim / 7 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2345140-8](../../../../../votacoes/2345140-8/) |
 | 14 mar 2023 | Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 366; não: 41; abstenção: 1; total: 408. | Maioria do partido: sim (45 sim / 36 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2351332-7](../../../../../votacoes/2351332-7/) |
 {: .t-evid}
 

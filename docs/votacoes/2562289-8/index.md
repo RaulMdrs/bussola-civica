@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 07 abr 2026: Aprovado o Requerimen
 | Resultado | aprovada |
 | Matéria | PLP 104/2025 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | Agricultura, Pecuária, Pesca e Extrativismo · [Economia](../../temas/economia/) · Previdência e Assistência Social |
+| Temas da matéria | Agricultura, Pecuária, Pesca e Extrativismo · [Economia](../../temas/economia/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **bancada liberada** |
 {: .t-docs}
 

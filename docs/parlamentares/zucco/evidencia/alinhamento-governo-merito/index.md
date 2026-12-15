@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Zucco — Alinhamento com o governo federal, Mérito"
-description: "A decomposição completa do número de Zucco: 446 votações em 23 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Zucco: 453 votações em 23 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Alinhamento com o governo federal
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Zucco: 446 votações em 2
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>31,2%</b> é <b>139</b> coincidências em
-<b>446</b> votações computáveis — as outras 307 estão
+<p><b>31,3%</b> é <b>142</b> coincidências em
+<b>453</b> votações computáveis — as outras 311 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>23 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,13 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 11 dez 2026 | Mantido o texto. Sim: 367; Não: 120; Total: 487. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2119881-428](../../../../votacoes/2119881-428/) |
+| 11 dez 2026 | Mantido o texto. Sim: 421; Não: 38; Total: 459. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-431](../../../../votacoes/2119881-431/) |
+| 11 dez 2026 | Suprimido o texto. Sim: 10; Não: 446; Total: 456. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-433](../../../../votacoes/2119881-433/) |
+| 11 dez 2026 | Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2119881-454](../../../../votacoes/2119881-454/) |
+| 11 dez 2026 | Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-457](../../../../votacoes/2119881-457/) |
+| 11 dez 2026 | Mantido o texto. Sim: 360; Não: 104; Total: 464. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2119881-459](../../../../votacoes/2119881-459/) |
+| 11 dez 2026 | Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2119881-463](../../../../votacoes/2119881-463/) |
 | 10 dez 2026 | Aprovada a Preferência. Sim: 339; Não: 102; Total: 441. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2119881-410](../../../../votacoes/2119881-410/) |
 | 10 dez 2026 | Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2119881-412](../../../../votacoes/2119881-412/) |
 | 09 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2662639-49](../../../../votacoes/2662639-49/) |
@@ -38,13 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 23 nov 2026 | Mantido o texto. Sim: 310; Não: 132; Total: 442. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2655570-57](../../../../votacoes/2655570-57/) |
 | 23 nov 2026 | Mantido o texto. Sim: 319; Não: 127; Abstenção: 1; Total: 447. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2655570-60](../../../../votacoes/2655570-60/) |
 | 14 out 2026 | Rejeitada a Subemenda Substitutiva ao Projeto de Lei Complementar nº 281, de 2019, adotada pelo relator da Comissão Especial. Sim: 252; Não: 176; Total: 428. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2236186-60](../../../../votacoes/2236186-60/) |
-| 14 out 2026 | Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 186, de 2026, adotada pelo relator da Comissão de Indústria, Comércio e Serviços, ressalvados os destaques. Sim: 461; Não: 4; Total: 465. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2635476-36](../../../../votacoes/2635476-36/) |
-| 03 set 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei Complementar nº 74, de 2026, adotada pelo relator da Comissão de Finanças e Tributação. Sim: 346; Não: 46; Abstenção: 3; Total: 395. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2611313-31](../../../../votacoes/2611313-31/) |
-| 12 ago 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 230, de 2025, adotado pela relatora da Comissão de Finanças e Tributação. Sim: 333; Não: 91; Total: 424. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2580259-24](../../../../votacoes/2580259-24/) |
-| 12 ago 2026 | Aprovado o Substitutivo Reformulado ao Projeto de Lei Complementar nº 114, de 2026, adotado pela relatora da Comissão de Minas e Energia, ressalvado o destaque. Sim: 318; Não: 113; Abstenção: 1; Total: 432. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2618177-71](../../../../votacoes/2618177-71/) |
-| 12 ago 2026 | Rejeitadas as Emendas de Plenário. Sim: 108; Não: 275; Abstenção: 1; Total: 384. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2618177-73](../../../../votacoes/2618177-73/) |
-| 12 ago 2026 | Rejeitada a Emenda de Plenário nº 1. Sim: 105; Não: 233; Total: 338. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2618177-82](../../../../votacoes/2618177-82/) |
-| 14 jul 2026 | Rejeitada a Emenda de Plenário nº 2. Sim: 134; Não: 285; Abstenção: 2; Total: 421. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2638483-34](../../../../votacoes/2638483-34/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

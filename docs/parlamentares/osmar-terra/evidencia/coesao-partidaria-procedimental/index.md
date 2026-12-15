@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Osmar Terra — Coesão com o próprio partido, Procedimental"
-description: "A decomposição completa do número de Osmar Terra: 400 votações em 20 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Osmar Terra: 401 votações em 21 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,10 +11,10 @@ description: "A decomposição completa do número de Osmar Terra: 400 votaçõe
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>60,0%</b> é <b>240</b> coincidências em
-<b>400</b> votações computáveis — as outras 160 estão
+<p><b>60,1%</b> é <b>241</b> coincidências em
+<b>401</b> votações computáveis — as outras 160 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
-repartida em <b>20 páginas</b> de até 20 votações,
+repartida em <b>21 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 <b>20ª</b>.</p>
 </div>
@@ -25,6 +25,7 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 11 dez 2026 | Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392. | Maioria do partido: sim (62 sim / 16 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-419](../../../../votacoes/2119881-419/) |
 | 08 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475. | Maioria do partido: nao (3 sim / 86 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2662802-8](../../../../votacoes/2662802-8/) |
 | 03 dez 2026 | Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. | Maioria do partido: sim (85 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2562481-42](../../../../votacoes/2562481-42/) |
 | 02 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387. | Maioria do partido: nao (26 sim / 55 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2659669-7](../../../../votacoes/2659669-7/) |
@@ -44,12 +45,11 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 28 abr 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 330; Não: 104; Total: 434. | Maioria do partido: sim (82 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2618104-8](../../../../votacoes/2618104-8/) |
 | 22 abr 2026 | Rejeitado o Requerimento. Sim: 117; Não: 278; Total: 395. | Maioria do partido: sim (70 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2368697-38](../../../../votacoes/2368697-38/) |
 | 22 abr 2026 | Rejeitado o Requerimento. Sim: 120; Não: 270; Total: 390. | Maioria do partido: sim (71 sim / 2 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2368697-43](../../../../votacoes/2368697-43/) |
-| 22 abr 2026 | Rejeitado o Requerimento. Sim: 119; Não: 241; Total: 360. | Maioria do partido: sim (67 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2368697-49](../../../../votacoes/2368697-49/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">
 <span class="passo inerte">← Anteriores</span>
-<span class="paginas"><b aria-current="page">1</b><a href="2/">2</a><a href="3/">3</a><span class="salto">…</span><a href="20/">20</a></span>
+<span class="paginas"><b aria-current="page">1</b><a href="2/">2</a><a href="3/">3</a><span class="salto">…</span><a href="21/">21</a></span>
 <a class="passo" href="2/" rel="next">Próximas →</a>
 </nav>
 

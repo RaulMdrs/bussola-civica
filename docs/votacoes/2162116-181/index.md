@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 28 abr 2026: Aprovada a Emenda de 
 | Resultado | aprovada |
 | Matéria | PEC 383/2017 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Previdência e Assistência Social |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

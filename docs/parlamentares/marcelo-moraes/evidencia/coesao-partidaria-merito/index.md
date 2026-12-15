@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Marcelo Moraes — Coesão com o próprio partido, Mérito"
-description: "A decomposição completa do número de Marcelo Moraes: 444 votações em 23 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Marcelo Moraes: 451 votações em 23 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Marcelo Moraes: 444 votaç
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>94,1%</b> é <b>418</b> coincidências em
-<b>444</b> votações computáveis — as outras 26 estão
+<p><b>94,2%</b> é <b>425</b> coincidências em
+<b>451</b> votações computáveis — as outras 26 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>23 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,13 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 11 dez 2026 | Mantido o texto. Sim: 358; Não: 122; Total: 480. | Maioria do partido: sim (85 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-422](../../../../votacoes/2119881-422/) |
+| 11 dez 2026 | Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387. | Maioria do partido: sim (66 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-425](../../../../votacoes/2119881-425/) |
+| 11 dez 2026 | Mantido o texto. Sim: 367; Não: 120; Total: 487. | Maioria do partido: nao (9 sim / 79 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-428](../../../../votacoes/2119881-428/) |
+| 11 dez 2026 | Mantido o texto. Sim: 421; Não: 38; Total: 459. | Maioria do partido: sim (85 sim / 3 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-431](../../../../votacoes/2119881-431/) |
+| 11 dez 2026 | Suprimido o texto. Sim: 10; Não: 446; Total: 456. | Maioria do partido: nao (0 sim / 87 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-433](../../../../votacoes/2119881-433/) |
+| 11 dez 2026 | Mantido o texto. Sim: 360; Não: 104; Total: 464. | Maioria do partido: nao (16 sim / 71 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-459](../../../../votacoes/2119881-459/) |
+| 11 dez 2026 | Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490. | Maioria do partido: nao (35 sim / 59 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-463](../../../../votacoes/2119881-463/) |
 | 10 dez 2026 | Aprovada a Preferência. Sim: 339; Não: 102; Total: 441. | Maioria do partido: nao (18 sim / 68 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-410](../../../../votacoes/2119881-410/) |
 | 09 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485. | Maioria do partido: nao (19 sim / 70 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2662639-49](../../../../votacoes/2662639-49/) |
 | 04 dez 2026 | Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. | Maioria do partido: sim (80 sim / 2 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2458742-130](../../../../votacoes/2458742-130/) |
@@ -38,13 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 03 set 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei Complementar nº 74, de 2026, adotada pelo relator da Comissão de Finanças e Tributação. Sim: 346; Não: 46; Abstenção: 3; Total: 395. | Maioria do partido: sim (44 sim / 23 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2611313-31](../../../../votacoes/2611313-31/) |
 | 12 ago 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 230, de 2025, adotado pela relatora da Comissão de Finanças e Tributação. Sim: 333; Não: 91; Total: 424. | Maioria do partido: sim (67 sim / 12 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2580259-24](../../../../votacoes/2580259-24/) |
 | 12 ago 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 80, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 327; Não: 26; Total: 353. | Maioria do partido: sim (72 sim / 3 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2611992-24](../../../../votacoes/2611992-24/) |
-| 12 ago 2026 | Aprovado o Substitutivo Reformulado ao Projeto de Lei Complementar nº 114, de 2026, adotado pela relatora da Comissão de Minas e Energia, ressalvado o destaque. Sim: 318; Não: 113; Abstenção: 1; Total: 432. | Maioria do partido: nao (6 sim / 78 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2618177-71](../../../../votacoes/2618177-71/) |
-| 12 ago 2026 | Rejeitadas as Emendas de Plenário. Sim: 108; Não: 275; Abstenção: 1; Total: 384. | Maioria do partido: sim (71 sim / 4 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2618177-73](../../../../votacoes/2618177-73/) |
-| 14 jul 2026 | Rejeitada a Emenda de Plenário nº 2. Sim: 134; Não: 285; Abstenção: 2; Total: 421. | Maioria do partido: nao (2 sim / 77 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2638483-34](../../../../votacoes/2638483-34/) |
-| 07 jul 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 41, de 2026, adotado pela relatora da Comissão de Defesa dos Direitos da Mulher. Sim: 470; Não: 1; Total: 471. | Maioria do partido: sim (92 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2606313-36](../../../../votacoes/2606313-36/) |
-| 17 jun 2026 | Rejeitada a Emenda n° 102. Sim: 22; Não: 378; Abstenção: 1; Total: 401. | Maioria do partido: nao (1 sim / 77 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2610975-23](../../../../votacoes/2610975-23/) |
-| 16 jun 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei Complementar nº 337, de 2017, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Sim: 417; Não: 19; Total: 436. | Maioria do partido: sim (73 sim / 9 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2122125-115](../../../../votacoes/2122125-115/) |
-| 28 mai 2026 | Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472. | Maioria do partido: sim (95 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2351506-102](../../../../votacoes/2351506-102/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

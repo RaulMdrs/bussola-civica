@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">53,5%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">198 <span>votações computáveis</span></span><span class="n-detalhe">365 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">40,0%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">150 <span>votações computáveis</span></span><span class="n-detalhe">335 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">70,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">255 <span>votações computáveis</span></span><span class="n-detalhe">365 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">61,0%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">210 <span>votações computáveis</span></span><span class="n-detalhe">335 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">53,5%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">198 <span>votações computáveis</span></span><span class="n-detalhe">374 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">40,0%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">150 <span>votações computáveis</span></span><span class="n-detalhe">336 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">70,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">255 <span>votações computáveis</span></span><span class="n-detalhe">374 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">61,0%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">210 <span>votações computáveis</span></span><span class="n-detalhe">336 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -44,6 +44,7 @@ registrado e o link para a fonte. Nenhum número deste site fica sem isso.
 |---|---:|---:|
 | [Viação, Transporte e Mobilidade](../../temas/viacao-transporte-e-mobilidade/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>7</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Trabalho e Emprego](../../temas/trabalho-e-emprego/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>11</b></span> <span class="aviso-n">amostra pequena</span> |
+| [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) | <span class="valor">66,7%</span> | <span class="n">n&nbsp;=&nbsp;<b>15</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Energia, Recursos Hídricos e Minerais](../../temas/energia-recursos-hidricos-e-minerais/) | <span class="valor">63,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>11</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Indústria, Comércio e Serviços](../../temas/industria-comercio-e-servicos/) | <span class="valor">62,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>8</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Administração Pública](../../temas/administracao-publica/) | <span class="valor">56,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>65</b></span> |

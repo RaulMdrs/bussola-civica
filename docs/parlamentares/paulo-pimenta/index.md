@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">97,3%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">224 <span>votações computáveis</span></span><span class="n-detalhe">300 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">97,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">168 <span>votações computáveis</span></span><span class="n-detalhe">272 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">98,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">272 <span>votações computáveis</span></span><span class="n-detalhe">300 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">98,8%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">241 <span>votações computáveis</span></span><span class="n-detalhe">272 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">97,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">231 <span>votações computáveis</span></span><span class="n-detalhe">309 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">97,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">169 <span>votações computáveis</span></span><span class="n-detalhe">273 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">97,9%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">281 <span>votações computáveis</span></span><span class="n-detalhe">309 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">98,8%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">242 <span>votações computáveis</span></span><span class="n-detalhe">273 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -46,6 +46,7 @@ registrado e o link para a fonte. Nenhum número deste site fica sem isso.
 | [Meio Ambiente e Desenvolvimento Sustentável](../../temas/meio-ambiente-e-desenvolvimento-sustentavel/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>25</b></span> |
 | [Saúde](../../temas/saude/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>14</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Indústria, Comércio e Serviços](../../temas/industria-comercio-e-servicos/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>12</b></span> <span class="aviso-n">amostra pequena</span> |
+| [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>26</b></span> |
 | [Viação, Transporte e Mobilidade](../../temas/viacao-transporte-e-mobilidade/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>9</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Energia, Recursos Hídricos e Minerais](../../temas/energia-recursos-hidricos-e-minerais/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>11</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Trabalho e Emprego](../../temas/trabalho-e-emprego/) | <span class="valor">100,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>18</b></span> <span class="aviso-n">amostra pequena</span> |
@@ -98,6 +99,15 @@ oficial, reproduzido sem edição — é o que torna o dado conferível.
 ### <span class="eixo-par">Divergências da maioria do próprio partido</span>
 
 <blockquote class="evidencia">
+<span class="data">11 dez 2026</span>
+<div class="corpo">
+<p>Mantido o texto. <span class="placar">Sim: 358; Não: 122; Total: 480.</span></p>
+<p class="referencia">Maioria do partido: nao (0 sim / 60 não entre os pares) — voto registrado: <b>sim</b>.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-422">Ver votação na fonte oficial</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia">
 <span class="data">12 ago 2026</span>
 <div class="corpo">
 <p>Aprovado o Substitutivo ao Projeto de Lei Complementar nº 230, de 2025, adotado pela relatora da Comissão de Finanças e Tributação. <span class="placar">Sim: 333; Não: 91; Total: 424.</span></p>
@@ -115,29 +125,20 @@ oficial, reproduzido sem edição — é o que torna o dado conferível.
 </div>
 </blockquote>
 
-<blockquote class="evidencia">
-<span class="data">10 set 2025</span>
-<div class="corpo">
-<p>Aprovado o Substitutivo ao Projeto de Lei nº 1.312, de 2025, adotado pelo relator da Comissão de Administração e Serviço Público. <span class="placar">Sim: 310; Não: 116; Total: 426.</span></p>
-<p class="referencia">Maioria do partido: sim (57 sim / 0 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2490985-54">Ver votação na fonte oficial</a>
-</div>
-</blockquote>
-
 ### A conta inteira
 
 Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 224 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 168 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 272 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 241 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 231 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 169 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 281 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 242 votações
 
 ## O que disse em plenário
 
-São **26 discursos** coletados no período, dos quais **23 substantivos** — os outros 3 são
+São **29 discursos** coletados no período, dos quais **26 substantivos** — os outros 3 são
 orientação de bancada, que a classificação separa do perfil e
 **não descarta**: estão nas páginas por ano, na íntegra.
 
@@ -146,6 +147,33 @@ O texto integral não é reproduzido aqui — o link de cada discurso leva à
 fonte que o publicou.
 
 ### Os 5 mais recentes
+
+<blockquote class="evidencia discurso" id="d-6809">
+<span class="data">11 dez 2026 · 13:32</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/74400/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6808">
+<span class="data">11 dez 2026 · 13:20</span>
+<div class="corpo">
+<p class="tipo">COMO LÍDER</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/74400/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
+
+<blockquote class="evidencia discurso" id="d-6807">
+<span class="data">11 dez 2026 · 13:00</span>
+<div class="corpo">
+<p class="tipo">PELA ORDEM</p>
+<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/deputados/74400/discursos">Ver na API da Câmara</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia discurso" id="d-6791">
 <span class="data">09 dez 2026 · 21:52</span>
@@ -165,38 +193,11 @@ fonte que o publicou.
 </div>
 </blockquote>
 
-<blockquote class="evidencia discurso" id="d-6745">
-<span class="data">23 nov 2026 · 23:28</span>
-<div class="corpo">
-<p class="tipo">ENCAMINHAMENTO DE VOTAÇÃO</p>
-<p>O Deputado encaminhou a votação do art. 6º-F que consta no art. 1º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico. Além disso, afirmou que a medida mais importante do ajuste é acabar com a compensação tributária usada por empresas para comprar créditos de bancos quebrados ou falidos e, com isso, não pagar imposto de renda. Sustentou que esse artifício já permitiu R$ 200 bilhões em compensações, podendo chegar a R$ 300 bilhões. Declarou que esses valores não integram a receita corrente líquida e não são repassados a Estados, Municípios, saúde, educação ou segurança pública.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
-<blockquote class="evidencia discurso" id="d-6744">
-<span class="data">23 nov 2026 · 23:24</span>
-<div class="corpo">
-<p class="tipo">PELA ORDEM</p>
-<p>O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico. Além disso, classificou como demagógica a emenda apresentada pela Oposição, afirmando que seu objetivo é confundir a opinião pública e devolver o projeto ao Senado. Alegou que a Oposição extinguiu os pisos da saúde e da educação, ao passo que o Governo atual aumentará o orçamento da saúde em mais de 21 bilhões e o da educação em mais de 11 bilhões de reais, além de garantir o reajuste real do salário mínimo e a proteção do BPC.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
-<blockquote class="evidencia discurso" id="d-6743">
-<span class="data">23 nov 2026 · 22:16</span>
-<div class="corpo">
-<p class="tipo">COMO LÍDER</p>
-<p class="sem-sumario">A fonte não publicou sumário para este discurso. O texto está no link abaixo.</p>
-<a class="fonte" href="https://imagem.camara.gov.br/dc_20b.asp?largura=&amp;altura=&amp;tipoForm=diarios&amp;selCodColecaoCsv=D&amp;Datain=24%2F11%2F2026&amp;txPagina=&amp;txSuplemento=&amp;enviar=Pesquisar">Ver no Diário da Câmara</a>
-</div>
-</blockquote>
-
 ### Todos, por ano
 
 | Ano | Discursos | Substantivos |
 |---|---:|---:|
-| [2026](discursos/2026/) | <span class="n"><b>19</b></span> | 18 |
+| [2026](discursos/2026/) | <span class="n"><b>22</b></span> | 21 |
 | [2025](discursos/2025/) | <span class="n"><b>7</b></span> | 5 |
 {: .t-anos}
 

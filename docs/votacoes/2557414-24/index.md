@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 02 fev 2026: Rejeitado o Requerime
 | Resultado | rejeitada |
 | Matéria | MPV 1313/2025 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Energia, Recursos Hídricos e Minerais](../../temas/energia-recursos-hidricos-e-minerais/) · Previdência e Assistência Social |
+| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Energia, Recursos Hídricos e Minerais](../../temas/energia-recursos-hidricos-e-minerais/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 

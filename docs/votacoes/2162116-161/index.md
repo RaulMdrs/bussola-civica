@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 08 abr 2026: Rejeitado o Requerime
 | Resultado | rejeitada |
 | Matéria | PEC 383/2017 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | Previdência e Assistência Social |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **bancada liberada** |
 {: .t-docs}
 

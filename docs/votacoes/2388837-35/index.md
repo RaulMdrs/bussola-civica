@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 21 fev 2024: Aprovado, em aprecia�
 | Resultado | aprovada |
 | Matéria | MPV 1188/2023 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Agricultura, Pecuária, Pesca e Extrativismo · [Defesa e Segurança](../../temas/defesa-e-seguranca/) · [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social · [Saúde](../../temas/saude/) |
+| Temas da matéria | Agricultura, Pecuária, Pesca e Extrativismo · [Defesa e Segurança](../../temas/defesa-e-seguranca/) · [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

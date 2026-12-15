@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 15 jul 2025: Aprovada a Redação 
 | Resultado | aprovada |
 | Matéria | PEC 66/2023 |
 | Natureza | ato formal — redação final |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

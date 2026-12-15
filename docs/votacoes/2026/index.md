@@ -2,17 +2,27 @@
 layout: default
 kind: indice
 title: "Votações de 2026"
-description: "As 175 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
+description: "As 185 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
 ---
 
 # Votações de 2026
 
-<p class="subtitulo">175 votações com voto individual recuperável.</p>
+<p class="subtitulo">185 votações com voto individual recuperável.</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
 | Data | Votação | Casa | Chamada |
 |---|---|---|---|
+| 11 dez 2026 | [Rejeitado o Requerimento.](../2119881-419/) | <span class="escopo">Câmara</span> | rejeitada |
+| 11 dez 2026 | [Mantido o texto.](../2119881-422/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Suprimido o texto.](../2119881-425/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Mantido o texto.](../2119881-428/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Mantido o texto.](../2119881-431/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Suprimido o texto.](../2119881-433/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026.](../2119881-454/) | <span class="escopo">Câmara</span> | aprovada |
+| 11 dez 2026 | [Suprimido o texto.](../2119881-457/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Mantido o texto.](../2119881-459/) | <span class="escopo">Câmara</span> | — |
+| 11 dez 2026 | [Mantido o texto.](../2119881-463/) | <span class="escopo">Câmara</span> | — |
 | 10 dez 2026 | [Aprovada a Preferência.](../2119881-410/) | <span class="escopo">Câmara</span> | aprovada |
 | 10 dez 2026 | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvad](../2119881-412/) | <span class="escopo">Câmara</span> | aprovada |
 | 10 dez 2026 | [Votação nominal da Emenda nº 4 (Substitutivo) à PEC nº 26/2026, nos termos do parecer, com](../7126/) | <span class="escopo">Senado</span> | rejeitada |

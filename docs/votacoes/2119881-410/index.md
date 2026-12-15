@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 10 dez 2026: Aprovada a Preferênc
 | Resultado | aprovada |
 | Matéria | PEC 287/2016 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Previdência e Assistência Social |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

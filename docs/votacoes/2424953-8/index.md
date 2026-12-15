@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 09 abr 2024: Aprovado o Requerimen
 | Resultado | aprovada |
 | Matéria | PL 1027/2024 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social |
+| Temas da matéria | [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

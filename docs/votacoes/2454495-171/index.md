@@ -16,7 +16,7 @@ description: "Como a bancada gaúcha votou em 15 jul 2025: Mantido o texto. Sim:
 | Placar | Sim: 342; Não: 126; Abstenção: 1; Total: 469. |
 | Matéria | PEC 66/2023 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

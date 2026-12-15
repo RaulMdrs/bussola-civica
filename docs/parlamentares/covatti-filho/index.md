@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">35,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">370 <span>votações computáveis</span></span><span class="n-detalhe">573 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">32,0%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">294 <span>votações computáveis</span></span><span class="n-detalhe">518 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">56,2%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">447 <span>votações computáveis</span></span><span class="n-detalhe">573 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">50,0%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">380 <span>votações computáveis</span></span><span class="n-detalhe">518 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">35,4%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">376 <span>votações computáveis</span></span><span class="n-detalhe">582 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">31,9%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">295 <span>votações computáveis</span></span><span class="n-detalhe">519 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">55,8%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">455 <span>votações computáveis</span></span><span class="n-detalhe">582 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">49,9%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">381 <span>votações computáveis</span></span><span class="n-detalhe">519 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -45,6 +45,7 @@ registrado e o link para a fonte. Nenhum número deste site fica sem isso.
 | [Indústria, Comércio e Serviços](../../temas/industria-comercio-e-servicos/) | <span class="valor">48,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>25</b></span> |
 | [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) | <span class="valor">42,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>179</b></span> |
 | [Economia](../../temas/economia/) | <span class="valor">42,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>59</b></span> |
+| [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) | <span class="valor">41,7%</span> | <span class="n">n&nbsp;=&nbsp;<b>24</b></span> |
 | [Saúde](../../temas/saude/) | <span class="valor">40,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>22</b></span> |
 | [Viação, Transporte e Mobilidade](../../temas/viacao-transporte-e-mobilidade/) | <span class="valor">38,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>18</b></span> <span class="aviso-n">amostra pequena</span> |
 | [Trabalho e Emprego](../../temas/trabalho-e-emprego/) | <span class="valor">35,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>17</b></span> <span class="aviso-n">amostra pequena</span> |
@@ -69,58 +70,58 @@ oficial, reproduzido sem edição — é o que torna o dado conferível.
 ### <span class="eixo-gov">Divergências da orientação do Governo</span>
 
 <blockquote class="evidencia">
-<span class="data">10 dez 2026</span>
+<span class="data">11 dez 2026</span>
 <div class="corpo">
-<p>Aprovada a Preferência. <span class="placar">Sim: 339; Não: 102; Total: 441.</span></p>
+<p>Mantido o texto. <span class="placar">Sim: 367; Não: 120; Total: 487.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-428">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">10 dez 2026</span>
+<span class="data">11 dez 2026</span>
 <div class="corpo">
-<p>Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. <span class="placar">Sim: 356; Não: 116; Abstenção: 3; Total: 475.</span></p>
+<p>Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. <span class="placar">Sim: 362; Não: 121; Abstenção: 2; Total: 485.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">09 dez 2026</span>
+<span class="data">11 dez 2026</span>
 <div class="corpo">
-<p>Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. <span class="placar">Sim: 361; Não: 122; Abstenção: 2; Total: 485.</span></p>
+<p>Mantido o texto. <span class="placar">Sim: 360; Não: 104; Total: 464.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 ### <span class="eixo-par">Divergências da maioria do próprio partido</span>
 
 <blockquote class="evidencia">
-<span class="data">10 dez 2026</span>
+<span class="data">11 dez 2026</span>
 <div class="corpo">
-<p>Aprovada a Preferência. <span class="placar">Sim: 339; Não: 102; Total: 441.</span></p>
-<p class="referencia">Maioria do partido: sim (32 sim / 8 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410">Ver votação na fonte oficial</a>
+<p>Suprimido o texto. <span class="placar">Sim: 212; Não: 174; Abstenção: 1; Total: 387.</span></p>
+<p class="referencia">Maioria do partido: nao (2 sim / 31 não entre os pares) — voto registrado: <b>sim</b>.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-425">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">10 dez 2026</span>
+<span class="data">11 dez 2026</span>
 <div class="corpo">
-<p>Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. <span class="placar">Sim: 356; Não: 116; Abstenção: 3; Total: 475.</span></p>
-<p class="referencia">Maioria do partido: sim (36 sim / 8 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412">Ver votação na fonte oficial</a>
+<p>Mantido o texto. <span class="placar">Sim: 367; Não: 120; Total: 487.</span></p>
+<p class="referencia">Maioria do partido: sim (40 sim / 6 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-428">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">09 dez 2026</span>
+<span class="data">11 dez 2026</span>
 <div class="corpo">
-<p>Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. <span class="placar">Sim: 361; Não: 122; Abstenção: 2; Total: 485.</span></p>
-<p class="referencia">Maioria do partido: sim (34 sim / 10 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-49">Ver votação na fonte oficial</a>
+<p>Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. <span class="placar">Sim: 362; Não: 121; Abstenção: 2; Total: 485.</span></p>
+<p class="referencia">Maioria do partido: sim (37 sim / 8 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
@@ -130,10 +131,10 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 370 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 294 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 447 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 380 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 376 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 295 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 455 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 381 votações
 
 ## O que disse em plenário
 

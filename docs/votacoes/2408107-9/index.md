@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 28 fev 2024: Aprovado o Requerimen
 | Resultado | aprovada |
 | Matéria | PL 5669/2023 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | Arte, Cultura e Religião · [Defesa e Segurança](../../temas/defesa-e-seguranca/) · [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · Educação · Previdência e Assistência Social · [Saúde](../../temas/saude/) |
+| Temas da matéria | Arte, Cultura e Religião · [Defesa e Segurança](../../temas/defesa-e-seguranca/) · [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · Educação · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) |
 | Orientação do Governo | **bancada liberada** |
 {: .t-docs}
 

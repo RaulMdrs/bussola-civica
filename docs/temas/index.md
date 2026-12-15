@@ -7,7 +7,7 @@ description: "Alinhamento com o governo federal recortado pelos 12 temas com vot
 
 # Temas
 
-<p class="subtitulo">Os eixos também são apurados <b>dentro de um tema</b>. Um tema vira recorte quando tem ao menos 30 votações nominais de mérito no período — hoje são <b>12</b>, dos 32 da classificação oficial da Câmara.</p>
+<p class="subtitulo">Os eixos também são apurados <b>dentro de um tema</b>. Um tema vira recorte quando tem ao menos 30 votações nominais de mérito no período — hoje são <b>13</b>, dos 32 da classificação oficial da Câmara.</p>
 
 | Tema | Votações nominais | Média da bancada |
 |---|---:|---:|
@@ -20,6 +20,7 @@ description: "Alinhamento com o governo federal recortado pelos 12 temas com vot
 | [Finanças Públicas e Orçamento](financas-publicas-e-orcamento/) | <span class="n"><b>258</b></span> | <span class="valor">64,2%</span> |
 | [Indústria, Comércio e Serviços](industria-comercio-e-servicos/) | <span class="n"><b>36</b></span> | <span class="valor">72,7%</span> |
 | [Meio Ambiente e Desenvolvimento Sustentável](meio-ambiente-e-desenvolvimento-sustentavel/) | <span class="n"><b>66</b></span> | <span class="valor">59,8%</span> |
+| [Previdência e Assistência Social](previdencia-e-assistencia-social/) | <span class="n"><b>36</b></span> | <span class="valor">70,1%</span> |
 | [Saúde](saude/) | <span class="n"><b>37</b></span> | <span class="valor">70,1%</span> |
 | [Trabalho e Emprego](trabalho-e-emprego/) | <span class="n"><b>31</b></span> | <span class="valor">67,9%</span> |
 | [Viação, Transporte e Mobilidade](viacao-transporte-e-mobilidade/) | <span class="n"><b>33</b></span> | <span class="valor">66,0%</span> |

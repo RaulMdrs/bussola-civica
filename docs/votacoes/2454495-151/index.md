@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 15 jul 2025: Rejeitada a Emenda n�
 | Resultado | rejeitada |
 | Matéria | PEC 66/2023 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 

@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 07 out 2025: Aprovado, em primeiro
 | Resultado | aprovada |
 | Matéria | PEC 14/2021 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Previdência e Assistência Social · [Saúde](../../temas/saude/) · [Trabalho e Emprego](../../temas/trabalho-e-emprego/) |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) · [Trabalho e Emprego](../../temas/trabalho-e-emprego/) |
 | Orientação do Governo | **—** |
 {: .t-docs}
 

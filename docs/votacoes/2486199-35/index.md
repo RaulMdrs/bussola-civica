@@ -16,7 +16,7 @@ description: "Como a bancada gaúcha votou em 18 mar 2025: Mantido o texto. Sim:
 | Placar | Sim: 386; Não: 27; Total: 413. |
 | Matéria | PLP 58/2025 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · Previdência e Assistência Social · [Saúde](../../temas/saude/) |
+| Temas da matéria | [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

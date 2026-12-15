@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 03 set 2025: Rejeitada a Emenda de
 | Resultado | rejeitada |
 | Matéria | PL 1546/2024 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Previdência e Assistência Social |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

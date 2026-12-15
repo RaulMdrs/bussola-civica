@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 07 ago 2025: Rejeitada a Emenda n�
 | Resultado | rejeitada |
 | Matéria | MPV 1296/2025 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · Previdência e Assistência Social |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 

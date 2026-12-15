@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 30 mai 2023: Rejeitada a Emenda de
 | Resultado | rejeitada |
 | Matéria | MPV 1164/2023 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · Previdência e Assistência Social |
+| Temas da matéria | [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 

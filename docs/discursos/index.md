@@ -9,7 +9,7 @@ description: "Procure uma palavra nos discursos dos deputados federais e senador
 
 <p class="subtitulo">Procura a palavra no <b>sumário publicado pela
 casa</b> — o texto da fonte, não uma classificação nossa. São
-<b>6.791 discursos</b> de 31 deputados e 3 senadores.</p>
+<b>6.809 discursos</b> de 31 deputados e 3 senadores.</p>
 
 <form class="busca" id="busca" role="search">
 <label for="q">Palavra ou expressão</label>
@@ -27,7 +27,7 @@ primeira vez.</p>
 <noscript>
 <div class="interrompe">
 <h4>A busca precisa de JavaScript — o resto do site não</h4>
-<p>Procurar uma palavra em 6.791 sumários exige o
+<p>Procurar uma palavra em 6.809 sumários exige o
 texto do lado do
 leitor, e este site não tem servidor. Sem JavaScript, a navegação
 abaixo continua inteira: cada parlamentar das duas casas, cada ano,
@@ -56,7 +56,7 @@ antes da busca.
 | [Daniel Trzeciak](../parlamentares/daniel-trzeciak/) | <span class="escopo">Câmara</span> | <span class="n"><b>57</b></span> | [2026](../parlamentares/daniel-trzeciak/discursos/2026/) · [2025](../parlamentares/daniel-trzeciak/discursos/2025/) · [2024](../parlamentares/daniel-trzeciak/discursos/2024/) · [2023](../parlamentares/daniel-trzeciak/discursos/2023/) |
 | [Danrlei de Deus Hinterholz](../parlamentares/danrlei-de-deus-hinterholz/) | <span class="escopo">Câmara</span> | <span class="n"><b>2</b></span> | [2026](../parlamentares/danrlei-de-deus-hinterholz/discursos/2026/) · [2025](../parlamentares/danrlei-de-deus-hinterholz/discursos/2025/) |
 | [Denise Pessôa](../parlamentares/denise-pessoa/) | <span class="escopo">Câmara</span> | <span class="n"><b>33</b></span> | [2026](../parlamentares/denise-pessoa/discursos/2026/) · [2025](../parlamentares/denise-pessoa/discursos/2025/) · [2024](../parlamentares/denise-pessoa/discursos/2024/) · [2023](../parlamentares/denise-pessoa/discursos/2023/) |
-| [Fernanda Melchionna](../parlamentares/fernanda-melchionna/) | <span class="escopo">Câmara</span> | <span class="n"><b>307</b></span> | [2026](../parlamentares/fernanda-melchionna/discursos/2026/) · [2025](../parlamentares/fernanda-melchionna/discursos/2025/) · [2024](../parlamentares/fernanda-melchionna/discursos/2024/) · [2023](../parlamentares/fernanda-melchionna/discursos/2023/) |
+| [Fernanda Melchionna](../parlamentares/fernanda-melchionna/) | <span class="escopo">Câmara</span> | <span class="n"><b>322</b></span> | [2026](../parlamentares/fernanda-melchionna/discursos/2026/) · [2025](../parlamentares/fernanda-melchionna/discursos/2025/) · [2024](../parlamentares/fernanda-melchionna/discursos/2024/) · [2023](../parlamentares/fernanda-melchionna/discursos/2023/) |
 | [Franciane Bayer](../parlamentares/franciane-bayer/) | <span class="escopo">Câmara</span> | <span class="n"><b>29</b></span> | [2026](../parlamentares/franciane-bayer/discursos/2026/) · [2025](../parlamentares/franciane-bayer/discursos/2025/) · [2024](../parlamentares/franciane-bayer/discursos/2024/) · [2023](../parlamentares/franciane-bayer/discursos/2023/) |
 | [Giovani Cherini](../parlamentares/giovani-cherini/) | <span class="escopo">Câmara</span> | <span class="n"><b>136</b></span> | [2026](../parlamentares/giovani-cherini/discursos/2026/) · [2025](../parlamentares/giovani-cherini/discursos/2025/) · [2024](../parlamentares/giovani-cherini/discursos/2024/) · [2023](../parlamentares/giovani-cherini/discursos/2023/) |
 | [Heitor Schuch](../parlamentares/heitor-schuch/) | <span class="escopo">Câmara</span> | <span class="n"><b>132</b></span> | [2026](../parlamentares/heitor-schuch/discursos/2026/) · [2025](../parlamentares/heitor-schuch/discursos/2025/) · [2024](../parlamentares/heitor-schuch/discursos/2024/) · [2023](../parlamentares/heitor-schuch/discursos/2023/) |
@@ -69,7 +69,7 @@ antes da busca.
 | [Mauricio Marcon](../parlamentares/mauricio-marcon/) | <span class="escopo">Câmara</span> | <span class="n"><b>273</b></span> | [2026](../parlamentares/mauricio-marcon/discursos/2026/) · [2025](../parlamentares/mauricio-marcon/discursos/2025/) · [2024](../parlamentares/mauricio-marcon/discursos/2024/) · [2023](../parlamentares/mauricio-marcon/discursos/2023/) |
 | [Márcio Biolchi](../parlamentares/marcio-biolchi/) | <span class="escopo">Câmara</span> | <span class="n"><b>0</b></span> | — |
 | [Osmar Terra](../parlamentares/osmar-terra/) | <span class="escopo">Câmara</span> | <span class="n"><b>116</b></span> | [2026](../parlamentares/osmar-terra/discursos/2026/) · [2025](../parlamentares/osmar-terra/discursos/2025/) · [2024](../parlamentares/osmar-terra/discursos/2024/) · [2023](../parlamentares/osmar-terra/discursos/2023/) |
-| [Paulo Pimenta](../parlamentares/paulo-pimenta/) | <span class="escopo">Câmara</span> | <span class="n"><b>26</b></span> | [2026](../parlamentares/paulo-pimenta/discursos/2026/) · [2025](../parlamentares/paulo-pimenta/discursos/2025/) |
+| [Paulo Pimenta](../parlamentares/paulo-pimenta/) | <span class="escopo">Câmara</span> | <span class="n"><b>29</b></span> | [2026](../parlamentares/paulo-pimenta/discursos/2026/) · [2025](../parlamentares/paulo-pimenta/discursos/2025/) |
 | [Pedro Westphalen](../parlamentares/pedro-westphalen/) | <span class="escopo">Câmara</span> | <span class="n"><b>29</b></span> | [2026](../parlamentares/pedro-westphalen/discursos/2026/) · [2025](../parlamentares/pedro-westphalen/discursos/2025/) · [2024](../parlamentares/pedro-westphalen/discursos/2024/) · [2023](../parlamentares/pedro-westphalen/discursos/2023/) |
 | [Pompeo de Mattos](../parlamentares/pompeo-de-mattos/) | <span class="escopo">Câmara</span> | <span class="n"><b>743</b></span> | [2026](../parlamentares/pompeo-de-mattos/discursos/2026/) · [2025](../parlamentares/pompeo-de-mattos/discursos/2025/) · [2024](../parlamentares/pompeo-de-mattos/discursos/2024/) · [2023](../parlamentares/pompeo-de-mattos/discursos/2023/) |
 | [Sanderson](../parlamentares/sanderson/) | <span class="escopo">Câmara</span> | <span class="n"><b>133</b></span> | [2026](../parlamentares/sanderson/discursos/2026/) · [2025](../parlamentares/sanderson/discursos/2025/) · [2024](../parlamentares/sanderson/discursos/2024/) · [2023](../parlamentares/sanderson/discursos/2023/) |

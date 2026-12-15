@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 28 fev 2024: Aprovada a Subemenda 
 | Resultado | aprovada |
 | Matéria | PL 9543/2018 |
 | Natureza | mérito da matéria |
-| Temas da matéria | Previdência e Assistência Social |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

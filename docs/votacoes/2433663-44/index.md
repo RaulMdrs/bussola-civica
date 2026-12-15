@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 28 mai 2026: Rejeitado o Requerime
 | Resultado | rejeitada |
 | Matéria | PL 1822/2024 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | Previdência e Assistência Social · [Saúde](../../temas/saude/) |
+| Temas da matéria | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Saúde](../../temas/saude/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

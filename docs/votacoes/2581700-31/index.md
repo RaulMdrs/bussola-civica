@@ -16,7 +16,7 @@ description: "Como a bancada gaúcha votou em 07 abr 2026: Mantido o texto. Sim:
 | Placar | Sim: 268; Não: 99; Total: 367. |
 | Matéria | MPV 1323/2025 |
 | Natureza | mérito da matéria |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · Agricultura, Pecuária, Pesca e Extrativismo · Previdência e Assistência Social · [Trabalho e Emprego](../../temas/trabalho-e-emprego/) |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · Agricultura, Pecuária, Pesca e Extrativismo · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) · [Trabalho e Emprego](../../temas/trabalho-e-emprego/) |
 | Orientação do Governo | **sim** |
 {: .t-docs}
 

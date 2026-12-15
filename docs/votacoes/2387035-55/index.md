@@ -17,7 +17,7 @@ description: "Como a bancada gaúcha votou em 04 out 2023: Rejeitado o Requerime
 | Resultado | rejeitada |
 | Matéria | PL 4426/2023 |
 | Natureza | requerimento — urgência, pauta, adiamento |
-| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Defesa e Segurança](../../temas/defesa-e-seguranca/) · [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · Previdência e Assistência Social |
+| Temas da matéria | [Administração Pública](../../temas/administracao-publica/) · [Defesa e Segurança](../../temas/defesa-e-seguranca/) · [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) · [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) |
 | Orientação do Governo | **nao** |
 {: .t-docs}
 
