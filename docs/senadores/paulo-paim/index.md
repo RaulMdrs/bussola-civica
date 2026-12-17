@@ -11,8 +11,8 @@ description: "Como Paulo Paim vota no Senado: coesão com o próprio partido, a 
 
 <div class="interrompe">
 <h4>Não compare estes números com os dos deputados</h4>
-<p>O Senado tem outro universo: <b>129 votações abertas</b> no
-período, contra 1.163 nominais da Câmara, porque
+<p>O Senado tem outro universo: <b>132 votações abertas</b> no
+período, contra 1.174 nominais da Câmara, porque
 <b>65% das votações do Senado são secretas</b> — nelas a origem
 confirma que o senador votou, não como.</p>
 </div>
@@ -28,7 +28,7 @@ por conta própria, que é o que este projeto não faz. Aqui existe um eixo só.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">94,1%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">118 <span>votações computáveis</span></span><span class="n-detalhe">129 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">93,4%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">121 <span>votações computáveis</span></span><span class="n-detalhe">132 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 Não há recorte entre mérito e procedimental aqui: a regra que separa os
@@ -39,6 +39,15 @@ validada para o texto do Senado. Sem recorte medido, não se inventa recorte.
 
 Amostra das votações em que o voto divergiu da maioria do próprio partido.
 As descrições são o texto original da fonte oficial.
+
+<blockquote class="evidencia">
+<span class="data">16 dez 2026</span>
+<div class="corpo">
+<p>Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.</p>
+<p class="referencia">Maioria do partido: nao (0 sim / 7 não entre os pares) — voto registrado: <b>sim</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7133">Ver votação na fonte oficial</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia">
 <span class="data">25 jun 2025</span>
@@ -58,18 +67,9 @@ As descrições são o texto original da fonte oficial.
 </div>
 </blockquote>
 
-<blockquote class="evidencia">
-<span class="data">25 jun 2025</span>
-<div class="corpo">
-<p>Votação nominal do Requerimento nº 451, de 2025, que solicita urgência para o Projeto de Lei Complementar nº 177, de 2023</p>
-<p class="referencia">Maioria do partido: sim (5 sim / 3 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=6953">Ver votação na fonte oficial</a>
-</div>
-</blockquote>
-
 ### A conta inteira
 
-- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 118 votações,
+- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 121 votações,
   coincidências inclusive
 
 ## O que disse em plenário

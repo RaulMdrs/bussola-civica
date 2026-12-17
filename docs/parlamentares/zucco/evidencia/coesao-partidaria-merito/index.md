@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Zucco — Coesão com o próprio partido, Mérito"
-description: "A decomposição completa do número de Zucco: 575 votações em 29 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Zucco: 582 votações em 30 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,10 +11,10 @@ description: "A decomposição completa do número de Zucco: 575 votações em 2
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>83,1%</b> é <b>478</b> coincidências em
-<b>575</b> votações computáveis — as outras 97 estão
+<p><b>82,6%</b> é <b>481</b> coincidências em
+<b>582</b> votações computáveis — as outras 101 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
-repartida em <b>29 páginas</b> de até 20 votações,
+repartida em <b>30 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 <b>20ª</b>.</p>
 </div>
@@ -25,6 +25,13 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398. | Maioria do partido: sim (73 sim / 4 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2234260-208](../../../../votacoes/2234260-208/) |
+| 16 dez 2026 | Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436. | Maioria do partido: sim (73 sim / 6 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2364109-60](../../../../votacoes/2364109-60/) |
+| 16 dez 2026 | Aprovada a Preferência. Sim: 245; Não: 206; Abstenção: 2; Total: 453. | Maioria do partido: nao (36 sim / 43 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2639692-58](../../../../votacoes/2639692-58/) |
+| 16 dez 2026 | Mantido o texto. Sim: 221; Não: 129; Abstenção: 3; Total: 353. | Maioria do partido: sim (62 sim / 2 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [749470-479](../../../../votacoes/749470-479/) |
+| 15 dez 2026 | Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471. | Maioria do partido: nao (4 sim / 76 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2647154-30](../../../../votacoes/2647154-30/) |
+| 15 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466. | Maioria do partido: nao (6 sim / 78 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2660024-26](../../../../votacoes/2660024-26/) |
+| 15 dez 2026 | Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428. | Maioria do partido: sim (73 sim / 5 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [2660024-29](../../../../votacoes/2660024-29/) |
 | 11 dez 2026 | Mantido o texto. Sim: 358; Não: 122; Total: 480. | Maioria do partido: sim (85 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-422](../../../../votacoes/2119881-422/) |
 | 11 dez 2026 | Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387. | Maioria do partido: sim (66 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-425](../../../../votacoes/2119881-425/) |
 | 11 dez 2026 | Mantido o texto. Sim: 367; Não: 120; Total: 487. | Maioria do partido: nao (9 sim / 79 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-428](../../../../votacoes/2119881-428/) |
@@ -38,18 +45,11 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 10 dez 2026 | Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475. | Maioria do partido: nao (22 sim / 65 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-412](../../../../votacoes/2119881-412/) |
 | 09 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 6.155, de 2026, adotado pelo relator da Comissão de Comunicação, ressalvados os destaques. Sim: 361; Não: 122; Abstenção: 2; Total: 485. | Maioria do partido: nao (19 sim / 70 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2662639-49](../../../../votacoes/2662639-49/) |
 | 25 nov 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 4.887, de 2023, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. Sim: 320; Não: 102; Total: 422. | Maioria do partido: nao (4 sim / 75 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2394518-60](../../../../votacoes/2394518-60/) |
-| 24 nov 2026 | Aprovado o Substitutivo ao Projeto de Lei nº 1.969, de 2022, da Comissão de Direitos Humanos, Minorias e Igualdade Racial. Sim: 292; Não: 147; Abstenção: 2; Total: 441. | Maioria do partido: nao (4 sim / 80 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [2332174-59](../../../../votacoes/2332174-59/) |
-| 23 nov 2026 | Aprovado o Projeto de Lei Complementar nº 299, de 2026, ressalvados os destaques. Sim: 353; Não: 128; Abstenção: 5; Total: 486. | Maioria do partido: nao (7 sim / 85 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2655570-39](../../../../votacoes/2655570-39/) |
-| 23 nov 2026 | Rejeitadas as Emendas de Plenário. Sim: 129; Não: 319; Abstenção: 4; Total: 452. | Maioria do partido: sim (84 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-41](../../../../votacoes/2655570-41/) |
-| 23 nov 2026 | Mantido o texto. Sim: 413; Não: 29; Total: 442. | Maioria do partido: sim (76 sim / 3 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-44](../../../../votacoes/2655570-44/) |
-| 23 nov 2026 | Rejeitada a Emenda de Plenário nº 23. Sim: 146; Não: 315; Abstenção: 1; Total: 462. | Maioria do partido: sim (80 sim / 6 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-47](../../../../votacoes/2655570-47/) |
-| 23 nov 2026 | Rejeitada a Emenda de Plenário nº 38. Sim: 172; Não: 282; Abstenção: 2; Total: 456. | Maioria do partido: sim (81 sim / 5 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-50](../../../../votacoes/2655570-50/) |
-| 23 nov 2026 | Mantido o texto. Sim: 333; Não: 138; Abstenção: 1; Total: 472. | Maioria do partido: nao (5 sim / 80 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2655570-53](../../../../votacoes/2655570-53/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">
 <span class="passo inerte">← Anteriores</span>
-<span class="paginas"><b aria-current="page">1</b><a href="2/">2</a><a href="3/">3</a><span class="salto">…</span><a href="29/">29</a></span>
+<span class="paginas"><b aria-current="page">1</b><a href="2/">2</a><a href="3/">3</a><span class="salto">…</span><a href="30/">30</a></span>
 <a class="passo" href="2/" rel="next">Próximas →</a>
 </nav>
 

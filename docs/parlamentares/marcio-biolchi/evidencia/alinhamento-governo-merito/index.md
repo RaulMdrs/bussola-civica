@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Márcio Biolchi — Alinhamento com o governo federal, Mérito"
-description: "A decomposição completa do número de Márcio Biolchi: 333 votações em 17 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Márcio Biolchi: 338 votações em 17 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Alinhamento com o governo federal
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Márcio Biolchi: 333 vota�
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>83,8%</b> é <b>279</b> coincidências em
-<b>333</b> votações computáveis — as outras 54 estão
+<p><b>84,0%</b> é <b>284</b> coincidências em
+<b>338</b> votações computáveis — as outras 54 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>17 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,11 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019. Sim: 243; Não: 155; Total: 398. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2234260-208](../../../../votacoes/2234260-208/) |
+| 16 dez 2026 | Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2364109-60](../../../../votacoes/2364109-60/) |
+| 15 dez 2026 | Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2647154-30](../../../../votacoes/2647154-30/) |
+| 15 dez 2026 | Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2660024-26](../../../../votacoes/2660024-26/) |
+| 15 dez 2026 | Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2660024-29](../../../../votacoes/2660024-29/) |
 | 11 dez 2026 | Mantido o texto. Sim: 367; Não: 120; Total: 487. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-428](../../../../votacoes/2119881-428/) |
 | 11 dez 2026 | Mantido o texto. Sim: 421; Não: 38; Total: 459. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2119881-431](../../../../votacoes/2119881-431/) |
 | 11 dez 2026 | Suprimido o texto. Sim: 10; Não: 446; Total: 456. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2119881-433](../../../../votacoes/2119881-433/) |
@@ -40,11 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 23 nov 2026 | Aprovado o Projeto de Lei Complementar nº 299, de 2026, ressalvados os destaques. Sim: 353; Não: 128; Abstenção: 5; Total: 486. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-39](../../../../votacoes/2655570-39/) |
 | 23 nov 2026 | Rejeitada a Emenda de Plenário nº 38. Sim: 172; Não: 282; Abstenção: 2; Total: 456. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2655570-50](../../../../votacoes/2655570-50/) |
 | 23 nov 2026 | Mantido o texto. Sim: 333; Não: 138; Abstenção: 1; Total: 472. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-53](../../../../votacoes/2655570-53/) |
-| 23 nov 2026 | Mantido o texto. Sim: 310; Não: 132; Total: 442. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-57](../../../../votacoes/2655570-57/) |
-| 23 nov 2026 | Mantido o texto. Sim: 319; Não: 127; Abstenção: 1; Total: 447. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2655570-60](../../../../votacoes/2655570-60/) |
-| 03 set 2026 | Aprovada a Subemenda Substitutiva ao Projeto de Lei Complementar nº 74, de 2026, adotada pelo relator da Comissão de Finanças e Tributação. Sim: 346; Não: 46; Abstenção: 3; Total: 395. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2611313-31](../../../../votacoes/2611313-31/) |
-| 12 ago 2026 | Aprovado o Substitutivo Reformulado ao Projeto de Lei Complementar nº 114, de 2026, adotado pela relatora da Comissão de Minas e Energia, ressalvado o destaque. Sim: 318; Não: 113; Abstenção: 1; Total: 432. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2618177-71](../../../../votacoes/2618177-71/) |
-| 12 ago 2026 | Rejeitadas as Emendas de Plenário. Sim: 108; Não: 275; Abstenção: 1; Total: 384. | Orientação do Governo: nao | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2618177-73](../../../../votacoes/2618177-73/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

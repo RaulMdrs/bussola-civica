@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Hamilton Mourão — Coesão com o próprio partido, Todas as votações abertas (página 4)"
-description: "A decomposição completa do número de Hamilton Mourão: 117 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 61ª à 80ª."
+description: "A decomposição completa do número de Hamilton Mourão: 119 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 61ª à 80ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Hamilton Mourão: 117 vota
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>84,6%</b> é <b>99</b> coincidências em
-<b>117</b> votações computáveis — as outras 18 estão
+<p><b>84,0%</b> é <b>100</b> coincidências em
+<b>119</b> votações computáveis — as outras 19 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>6 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>61ª</b> à
@@ -25,6 +25,8 @@ da mais recente para a mais antiga. Esta traz da <b>61ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 19 dez 2024 | Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024, nos termos do parecer (1º Turno), ressalvado o destaque. | Maioria do partido: nao (0 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6914](../../../../../votacoes/6914/) |
+| 19 dez 2024 | Votação nominal do §11 do art. 37 da CF, constante da Emenda nº1 à Proposta de Emenda à Constituição 54/2024, destacado. | Maioria do partido: sim (2 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6915](../../../../../votacoes/6915/) |
 | 19 dez 2024 | Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024 (2º Turno). | Maioria do partido: nao (0 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6916](../../../../../votacoes/6916/) |
 | 19 dez 2024 | Votação nominal do Projeto de Lei nº 4.614, de 2024, nos termos do parecer. | Maioria do partido: nao (0 sim / 3 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6917](../../../../../votacoes/6917/) |
 | 18 dez 2024 | Votação nominal do Projeto de Lei Complementar nº 92, de 2024, nos termos do parecer. | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6908](../../../../../votacoes/6908/) |
@@ -43,8 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>61ª</b> à
 | 14 ago 2024 | Votação nominal da Emenda nº 7 (Substitutivo) à PEC nº 66/2023, nos termos dos pareceres (1º Turno). | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6867](../../../../../votacoes/6867/) |
 | 14 ago 2024 | Votação nominal da Proposta de Emenda à Constituição nº 66, de 2023 (2º Turno). | Maioria do partido: sim (3 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6868](../../../../../votacoes/6868/) |
 | 14 ago 2024 | Votação nominal da Proposta de Emenda à Constituição nº 9, de 2023, nos termos do parecer (1º turno). | Maioria do partido: nao (1 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6873](../../../../../votacoes/6873/) |
-| 14 ago 2024 | Votação nominal da Proposta de Emenda à Constituição nº 9, de 2023 (2º turno). | Maioria do partido: nao (1 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6874](../../../../../votacoes/6874/) |
-| 03 jul 2024 | Votação nominal da Emenda nº 26 ao Projeto de Lei nº 2.308, de 2023, destacada. | Maioria do partido: nao (0 sim / 2 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [6849](../../../../../votacoes/6849/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

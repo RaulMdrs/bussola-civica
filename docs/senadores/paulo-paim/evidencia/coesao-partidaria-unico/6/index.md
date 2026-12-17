@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Paulo Paim — Coesão com o próprio partido, Todas as votações abertas (página 6)"
-description: "A decomposição completa do número de Paulo Paim: 118 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 101ª à 118ª."
+description: "A decomposição completa do número de Paulo Paim: 121 votações em 7 páginas, uma por linha, com link para a fonte. Esta traz da 101ª à 120ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,12 +11,12 @@ description: "A decomposição completa do número de Paulo Paim: 118 votações
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>94,1%</b> é <b>111</b> coincidências em
-<b>118</b> votações computáveis — as outras 7 estão
+<p><b>93,4%</b> é <b>113</b> coincidências em
+<b>121</b> votações computáveis — as outras 8 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
-repartida em <b>6 páginas</b> de até 20 votações,
+repartida em <b>7 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>101ª</b> à
-<b>118ª</b>.</p>
+<b>120ª</b>.</p>
 </div>
 
 > **Coincidiu e divergiu não são acerto e erro.** São o que a conta mede:
@@ -25,6 +25,9 @@ da mais recente para a mais antiga. Esta traz da <b>101ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 12 dez 2023 | Votação nominal do Requerimento nº 1.103, de 2023 - Solicita o encerramento da discussão do PL nº 3.626/2023. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6799](../../../../../votacoes/6799/) |
+| 12 dez 2023 | Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada. | Maioria do partido: nao (0 sim / 6 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6800](../../../../../votacoes/6800/) |
+| 29 nov 2023 | Votação nominal do Projeto de Lei Complementar nº 243, de 2023, nos termos dos Pareceres. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6783](../../../../../votacoes/6783/) |
 | 21 nov 2023 | Votação nominal do Requerimento nº 1.039, de 2023, de Líderes, solicitando calendário especial para a PEC nº 8/2021. | Maioria do partido: nao (0 sim / 6 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6779](../../../../../votacoes/6779/) |
 | 14 nov 2023 | Votação nominal do Projeto de Lei Complementar nº 205, de 2023, nos termos do Parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6778](../../../../../votacoes/6778/) |
 | 07 nov 2023 | Votação nominal do RQS 988/2023, que solicita calendário especial para a Proposta de Emenda à Constituição nº 45, de 2019. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6772](../../../../../votacoes/6772/) |
@@ -42,13 +45,12 @@ da mais recente para a mais antiga. Esta traz da <b>101ª</b> à
 | 21 jun 2023 | Votação nominal da Emenda nº 101 ao Projeto de Lei Complementar nº 93, de 2023, destacada. | Maioria do partido: nao (0 sim / 6 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6717](../../../../../votacoes/6717/) |
 | 20 jun 2023 | Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada. | Maioria do partido: nao (0 sim / 6 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [6709](../../../../../votacoes/6709/) |
 | 31 mai 2023 | Votação nominal do PLV nº 12/2023 e Pressupostos Constitucionais da MPV nº 1.154/2023, nos termos do Parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6704](../../../../../votacoes/6704/) |
-| 19 abr 2023 | Votação nominal do Projeto de Resolução nº 46, de 2023, nos termos do Parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [6676](../../../../../votacoes/6676/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">
 <a class="passo" href="../5/" rel="prev">← Anteriores</a>
-<span class="paginas"><a href="../">1</a><span class="salto">…</span><a href="../4/">4</a><a href="../5/">5</a><b aria-current="page">6</b></span>
-<span class="passo inerte">Próximas →</span>
+<span class="paginas"><a href="../">1</a><span class="salto">…</span><a href="../4/">4</a><a href="../5/">5</a><b aria-current="page">6</b><a href="../7/">7</a></span>
+<a class="passo" href="../7/" rel="next">Próximas →</a>
 </nav>
 
 O identificador da última coluna é o da votação na fonte oficial, e o

@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Denise Pessôa — Coesão com o próprio partido, Procedimental"
-description: "A decomposição completa do número de Denise Pessôa: 488 votações em 25 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Denise Pessôa: 491 votações em 25 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Denise Pessôa: 488 votaç
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>98,4%</b> é <b>480</b> coincidências em
-<b>488</b> votações computáveis — as outras 8 estão
+<p><b>98,4%</b> é <b>483</b> coincidências em
+<b>491</b> votações computáveis — as outras 8 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>25 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,9 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319. | Maioria do partido: nao (0 sim / 42 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2234260-206](../../../../votacoes/2234260-206/) |
+| 16 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454. | Maioria do partido: sim (60 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2665839-7](../../../../votacoes/2665839-7/) |
+| 15 dez 2026 | Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421. | Maioria do partido: nao (0 sim / 59 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2617268-38](../../../../votacoes/2617268-38/) |
 | 08 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475. | Maioria do partido: sim (60 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2662802-8](../../../../votacoes/2662802-8/) |
 | 03 dez 2026 | Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. | Maioria do partido: nao (1 sim / 52 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2562481-42](../../../../votacoes/2562481-42/) |
 | 02 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 268; Não: 119; Total: 387. | Maioria do partido: sim (45 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2659669-7](../../../../votacoes/2659669-7/) |
@@ -42,9 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 28 mai 2026 | Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425. | Maioria do partido: sim (56 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2351506-95](../../../../votacoes/2351506-95/) |
 | 28 mai 2026 | Rejeitado o Requerimento. Sim: 99; Não: 277; Total: 376. | Maioria do partido: sim (43 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2433663-44](../../../../votacoes/2433663-44/) |
 | 27 mai 2026 | Aprovado o Requerimento. Sim: 372; Não: 101; Total: 473. | Maioria do partido: sim (64 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2233802-416](../../../../votacoes/2233802-416/) |
-| 26 mai 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426. | Maioria do partido: sim (55 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2626432-8](../../../../votacoes/2626432-8/) |
-| 21 mai 2026 | Rejeitado o Requerimento. Sim: 94; Não: 228; Total: 322. | Maioria do partido: sim (38 sim / 1 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2586587-30](../../../../votacoes/2586587-30/) |
-| 20 mai 2026 | Rejeitado o Requerimento. Sim: 115; Não: 313; Total: 428. | Maioria do partido: nao (0 sim / 57 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [2613731-29](../../../../votacoes/2613731-29/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

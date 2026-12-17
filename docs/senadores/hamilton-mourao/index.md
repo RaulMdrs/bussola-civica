@@ -11,8 +11,8 @@ description: "Como Hamilton Mourão vota no Senado: coesão com o próprio parti
 
 <div class="interrompe">
 <h4>Não compare estes números com os dos deputados</h4>
-<p>O Senado tem outro universo: <b>129 votações abertas</b> no
-período, contra 1.163 nominais da Câmara, porque
+<p>O Senado tem outro universo: <b>132 votações abertas</b> no
+período, contra 1.174 nominais da Câmara, porque
 <b>65% das votações do Senado são secretas</b> — nelas a origem
 confirma que o senador votou, não como.</p>
 </div>
@@ -28,7 +28,7 @@ por conta própria, que é o que este projeto não faz. Aqui existe um eixo só.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">84,6%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">117 <span>votações computáveis</span></span><span class="n-detalhe">129 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">84,0%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">119 <span>votações computáveis</span></span><span class="n-detalhe">132 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 Não há recorte entre mérito e procedimental aqui: a regra que separa os
@@ -39,6 +39,15 @@ validada para o texto do Senado. Sem recorte medido, não se inventa recorte.
 
 Amostra das votações em que o voto divergiu da maioria do próprio partido.
 As descrições são o texto original da fonte oficial.
+
+<blockquote class="evidencia">
+<span class="data">16 dez 2026</span>
+<div class="corpo">
+<p>Votação nominal do Projeto de Lei Complementar nº 321, de 2026, nos termos do parecer.</p>
+<p class="referencia">Maioria do partido: sim (3 sim / 1 não entre os pares) — voto registrado: <b>nao</b>.</p>
+<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7134">Ver votação na fonte oficial</a>
+</div>
+</blockquote>
 
 <blockquote class="evidencia">
 <span class="data">10 dez 2026</span>
@@ -58,18 +67,9 @@ As descrições são o texto original da fonte oficial.
 </div>
 </blockquote>
 
-<blockquote class="evidencia">
-<span class="data">09 dez 2026</span>
-<div class="corpo">
-<p>Votação nominal do Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a matéria.</p>
-<p class="referencia">Maioria do partido: sim (3 sim / 2 não entre os pares) — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://legis.senado.leg.br/dadosabertos/votacao?codigoSessaoVotacao=7125">Ver votação na fonte oficial</a>
-</div>
-</blockquote>
-
 ### A conta inteira
 
-- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 117 votações,
+- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 119 votações,
   coincidências inclusive
 
 ## O que disse em plenário

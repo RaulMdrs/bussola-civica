@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Osmar Terra — Alinhamento com o governo federal, Procedimental"
-description: "A decomposição completa do número de Osmar Terra: 309 votações em 16 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Osmar Terra: 311 votações em 16 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Alinhamento com o governo federal
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Osmar Terra: 309 votaçõe
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>22,3%</b> é <b>69</b> coincidências em
-<b>309</b> votações computáveis — as outras 240 estão
+<p><b>22,2%</b> é <b>69</b> coincidências em
+<b>311</b> votações computáveis — as outras 242 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>16 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,8 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2665839-7](../../../../votacoes/2665839-7/) |
+| 15 dez 2026 | Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2617268-38](../../../../votacoes/2617268-38/) |
 | 11 dez 2026 | Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2119881-419](../../../../votacoes/2119881-419/) |
 | 08 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2662802-8](../../../../votacoes/2662802-8/) |
 | 03 dez 2026 | Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2562481-42](../../../../votacoes/2562481-42/) |
@@ -43,8 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 22 abr 2026 | Rejeitado o Requerimento. Sim: 119; Não: 241; Total: 360. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2368697-49](../../../../votacoes/2368697-49/) |
 | 22 abr 2026 | Rejeitado o Requerimento. Sim: 127; Não: 268; Total: 395. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2419128-78](../../../../votacoes/2419128-78/) |
 | 15 abr 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 29; Total: 384. | Orientação do Governo: sim | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [2578968-7](../../../../votacoes/2578968-7/) |
-| 07 abr 2026 | Rejeitado o Requerimento. Sim: 60; Não: 306; Total: 366. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2503998-70](../../../../votacoes/2503998-70/) |
-| 25 mar 2026 | Rejeitado o Requerimento. Sim: 137; Não: 257; Total: 394. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2595984-22](../../../../votacoes/2595984-22/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Paulo Paim — Coesão com o próprio partido, Todas as votações abertas"
-description: "A decomposição completa do número de Paulo Paim: 118 votações em 6 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Paulo Paim: 121 votações em 7 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,10 +11,10 @@ description: "A decomposição completa do número de Paulo Paim: 118 votações
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>94,1%</b> é <b>111</b> coincidências em
-<b>118</b> votações computáveis — as outras 7 estão
+<p><b>93,4%</b> é <b>113</b> coincidências em
+<b>121</b> votações computáveis — as outras 8 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
-repartida em <b>6 páginas</b> de até 20 votações,
+repartida em <b>7 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 <b>20ª</b>.</p>
 </div>
@@ -25,6 +25,9 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres. | Maioria do partido: nao (0 sim / 7 não entre os pares) | <b>sim</b> | <span class="divergiu">divergiu</span> | [7133](../../../../votacoes/7133/) |
+| 16 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 321, de 2026, nos termos do parecer. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7134](../../../../votacoes/7134/) |
+| 16 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 342, de 2026, nos termos do parecer. | Maioria do partido: nao (0 sim / 2 não entre os pares) | <b>nao</b> | <span class="coincidiu">coincidiu</span> | [7136](../../../../votacoes/7136/) |
 | 10 dez 2026 | Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer da Comissão Diretora (2º Turno). | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7127](../../../../votacoes/7127/) |
 | 10 dez 2026 | Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7128](../../../../votacoes/7128/) |
 | 09 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 80, de 2026, nos termos do parecer. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7124](../../../../votacoes/7124/) |
@@ -42,14 +45,11 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 09 jun 2026 | Votação nominal do Projeto de Lei Complementar nº 55, de 2026, nos termos do parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7092](../../../../votacoes/7092/) |
 | 27 mai 2026 | Votação nominal do Projeto de Lei Complementar nº 11, de 2026. | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7091](../../../../votacoes/7091/) |
 | 25 mar 2026 | Votação nominal do Projeto de Lei Complementar n° 6, de 2024. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7052](../../../../votacoes/7052/) |
-| 24 mar 2026 | Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7050](../../../../votacoes/7050/) |
-| 24 mar 2026 | Votação nominal do Projeto de Lei Complementar nº 77, de 2026, nos termos do parecer. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7051](../../../../votacoes/7051/) |
-| 25 fev 2026 | Votação nominal do Projeto de Lei Complementar nº 14, de 2026, nos termos do parecer. | Maioria do partido: sim (8 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7049](../../../../votacoes/7049/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">
 <span class="passo inerte">← Anteriores</span>
-<span class="paginas"><b aria-current="page">1</b><a href="2/">2</a><a href="3/">3</a><span class="salto">…</span><a href="6/">6</a></span>
+<span class="paginas"><b aria-current="page">1</b><a href="2/">2</a><a href="3/">3</a><span class="salto">…</span><a href="7/">7</a></span>
 <a class="passo" href="2/" rel="next">Próximas →</a>
 </nav>
 

@@ -11,8 +11,8 @@ description: "Como Luis Carlos Heinze vota no Senado: coesão com o próprio par
 
 <div class="interrompe">
 <h4>Não compare estes números com os dos deputados</h4>
-<p>O Senado tem outro universo: <b>129 votações abertas</b> no
-período, contra 1.163 nominais da Câmara, porque
+<p>O Senado tem outro universo: <b>132 votações abertas</b> no
+período, contra 1.174 nominais da Câmara, porque
 <b>65% das votações do Senado são secretas</b> — nelas a origem
 confirma que o senador votou, não como.</p>
 </div>
@@ -28,7 +28,7 @@ por conta própria, que é o que este projeto não faz. Aqui existe um eixo só.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">84,4%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">90 <span>votações computáveis</span></span><span class="n-detalhe">129 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Todas as votações abertas</span> | [<span class="valor">84,8%</span>](evidencia/coesao-partidaria-unico/) | <span class="n-detalhe">92 <span>votações computáveis</span></span><span class="n-detalhe">132 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 Não há recorte entre mérito e procedimental aqui: a regra que separa os
@@ -69,7 +69,7 @@ As descrições são o texto original da fonte oficial.
 
 ### A conta inteira
 
-- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 90 votações,
+- [Coesão com o próprio partido, todas as votações abertas](evidencia/coesao-partidaria-unico/) — 92 votações,
   coincidências inclusive
 
 ## O que disse em plenário

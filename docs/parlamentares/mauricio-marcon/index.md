@@ -18,10 +18,10 @@ quantas votações ocorreram no período de exercício de cada um.
 
 | Eixo | Escopo | Valor | Base de cálculo |
 |---|---|---:|---|
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">28,7%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">442 <span>votações computáveis</span></span><span class="n-detalhe">608 <span>votações no exercício</span></span> |
-| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">20,6%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">394 <span>votações computáveis</span></span><span class="n-detalhe">545 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">53,8%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">556 <span>votações computáveis</span></span><span class="n-detalhe">608 <span>votações no exercício</span></span> |
-| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">45,3%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">506 <span>votações computáveis</span></span><span class="n-detalhe">545 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Mérito</span> | [<span class="valor">28,6%</span>](evidencia/alinhamento-governo-merito/) | <span class="n-detalhe">447 <span>votações computáveis</span></span><span class="n-detalhe">616 <span>votações no exercício</span></span> |
+| <span class="eixo-gov">Alinhamento com o governo federal</span> | <span class="escopo">Procedimental</span> | [<span class="valor">20,4%</span>](evidencia/alinhamento-governo-procedimental/) | <span class="n-detalhe">397 <span>votações computáveis</span></span><span class="n-detalhe">548 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Mérito</span> | [<span class="valor">54,3%</span>](evidencia/coesao-partidaria-merito/) | <span class="n-detalhe">562 <span>votações computáveis</span></span><span class="n-detalhe">616 <span>votações no exercício</span></span> |
+| <span class="eixo-par">Coesão com o próprio partido</span> | <span class="escopo">Procedimental</span> | [<span class="valor">45,6%</span>](evidencia/coesao-partidaria-procedimental/) | <span class="n-detalhe">509 <span>votações computáveis</span></span><span class="n-detalhe">548 <span>votações no exercício</span></span> |
 {: .t-eixos}
 
 **Cada percentual acima é um link** para a sua decomposição completa —
@@ -44,16 +44,16 @@ registrado e o link para a fonte. Nenhum número deste site fica sem isso.
 |---|---:|---:|
 | [Previdência e Assistência Social](../../temas/previdencia-e-assistencia-social/) | <span class="valor">41,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>31</b></span> |
 | [Indústria, Comércio e Serviços](../../temas/industria-comercio-e-servicos/) | <span class="valor">41,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>29</b></span> |
-| [Energia, Recursos Hídricos e Minerais](../../temas/energia-recursos-hidricos-e-minerais/) | <span class="valor">40,7%</span> | <span class="n">n&nbsp;=&nbsp;<b>27</b></span> |
 | [Saúde](../../temas/saude/) | <span class="valor">40,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>25</b></span> |
+| [Energia, Recursos Hídricos e Minerais](../../temas/energia-recursos-hidricos-e-minerais/) | <span class="valor">39,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>28</b></span> |
 | [Defesa e Segurança](../../temas/defesa-e-seguranca/) | <span class="valor">34,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>35</b></span> |
-| [Economia](../../temas/economia/) | <span class="valor">31,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>72</b></span> |
-| [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) | <span class="valor">31,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>210</b></span> |
+| [Economia](../../temas/economia/) | <span class="valor">31,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>73</b></span> |
+| [Finanças Públicas e Orçamento](../../temas/financas-publicas-e-orcamento/) | <span class="valor">30,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>214</b></span> |
 | [Viação, Transporte e Mobilidade](../../temas/viacao-transporte-e-mobilidade/) | <span class="valor">29,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>17</b></span> <span class="aviso-n">amostra pequena</span> |
-| [Meio Ambiente e Desenvolvimento Sustentável](../../temas/meio-ambiente-e-desenvolvimento-sustentavel/) | <span class="valor">24,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>50</b></span> |
+| [Meio Ambiente e Desenvolvimento Sustentável](../../temas/meio-ambiente-e-desenvolvimento-sustentavel/) | <span class="valor">23,1%</span> | <span class="n">n&nbsp;=&nbsp;<b>52</b></span> |
 | [Trabalho e Emprego](../../temas/trabalho-e-emprego/) | <span class="valor">20,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>24</b></span> |
-| [Administração Pública](../../temas/administracao-publica/) | <span class="valor">20,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>131</b></span> |
-| [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) | <span class="valor">16,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>49</b></span> |
+| [Administração Pública](../../temas/administracao-publica/) | <span class="valor">20,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>132</b></span> |
+| [Direitos Humanos e Minorias](../../temas/direitos-humanos-e-minorias/) | <span class="valor">16,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>50</b></span> |
 | [Direito Penal e Processual Penal](../../temas/direito-penal-e-processual-penal/) | <span class="valor">16,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>25</b></span> |
 {: .t-temas}
 
@@ -70,29 +70,29 @@ oficial, reproduzido sem edição — é o que torna o dado conferível.
 ### <span class="eixo-gov">Divergências da orientação do Governo</span>
 
 <blockquote class="evidencia">
-<span class="data">11 dez 2026</span>
+<span class="data">16 dez 2026</span>
 <div class="corpo">
-<p>Mantido o texto. <span class="placar">Sim: 367; Não: 120; Total: 487.</span></p>
+<p>Aprovada a Preferência. <span class="placar">Sim: 245; Não: 206; Abstenção: 2; Total: 453.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-428">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2639692-58">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">11 dez 2026</span>
+<span class="data">15 dez 2026</span>
 <div class="corpo">
-<p>Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. <span class="placar">Sim: 362; Não: 121; Abstenção: 2; Total: 485.</span></p>
+<p>Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. <span class="placar">Sim: 361; Não: 105; Total: 466.</span></p>
 <p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454">Ver votação na fonte oficial</a>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2660024-26">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
 <blockquote class="evidencia">
-<span class="data">11 dez 2026</span>
+<span class="data">15 dez 2026</span>
 <div class="corpo">
-<p>Mantido o texto. <span class="placar">Sim: 360; Não: 104; Total: 464.</span></p>
-<p class="referencia">Orientação do Governo: sim — voto registrado: <b>nao</b>.</p>
-<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459">Ver votação na fonte oficial</a>
+<p>Rejeitadas as Emendas de Plenário ao Substitutivo. <span class="placar">Sim: 102; Não: 326; Total: 428.</span></p>
+<p class="referencia">Orientação do Governo: nao — voto registrado: <b>sim</b>.</p>
+<a class="fonte" href="https://dadosabertos.camara.leg.br/api/v2/votacoes/2660024-29">Ver votação na fonte oficial</a>
 </div>
 </blockquote>
 
@@ -131,10 +131,10 @@ Acima é amostra, e diz que é. A decomposição completa — **todas** as
 votações que entraram em cada número, coincidências inclusive — está em
 uma página por eixo e escopo:
 
-- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 442 votações
-- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 394 votações
-- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 556 votações
-- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 506 votações
+- [Alinhamento com o governo federal, mérito](evidencia/alinhamento-governo-merito/) — 447 votações
+- [Alinhamento com o governo federal, procedimental](evidencia/alinhamento-governo-procedimental/) — 397 votações
+- [Coesão com o próprio partido, mérito](evidencia/coesao-partidaria-merito/) — 562 votações
+- [Coesão com o próprio partido, procedimental](evidencia/coesao-partidaria-procedimental/) — 509 votações
 
 ## O que disse em plenário
 

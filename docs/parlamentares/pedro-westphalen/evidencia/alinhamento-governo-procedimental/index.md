@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Pedro Westphalen — Alinhamento com o governo federal, Procedimental"
-description: "A decomposição completa do número de Pedro Westphalen: 334 votações em 17 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Pedro Westphalen: 337 votações em 17 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Alinhamento com o governo federal
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Pedro Westphalen: 334 vota
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>41,9%</b> é <b>140</b> coincidências em
-<b>334</b> votações computáveis — as outras 194 estão
+<p><b>41,5%</b> é <b>140</b> coincidências em
+<b>337</b> votações computáveis — as outras 197 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>17 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,9 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Rejeitado o Requerimento. Sim: 79; Não: 240; Total: 319. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2234260-206](../../../../votacoes/2234260-206/) |
+| 16 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 298; Não: 154; Abstenção: 2; Total: 454. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2665839-7](../../../../votacoes/2665839-7/) |
+| 15 dez 2026 | Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2617268-38](../../../../votacoes/2617268-38/) |
 | 11 dez 2026 | Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2119881-419](../../../../votacoes/2119881-419/) |
 | 08 dez 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 153; Abstenção: 4; Total: 475. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2662802-8](../../../../votacoes/2662802-8/) |
 | 03 dez 2026 | Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2562481-42](../../../../votacoes/2562481-42/) |
@@ -42,9 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 03 jun 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 311; Não: 135; Abstenção: 2; Total: 448. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2629954-8](../../../../votacoes/2629954-8/) |
 | 28 mai 2026 | Rejeitado o Requerimento. Sim: 99; Não: 277; Total: 376. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2433663-44](../../../../votacoes/2433663-44/) |
 | 21 mai 2026 | Rejeitado o Requerimento. Sim: 94; Não: 228; Total: 322. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2586587-30](../../../../votacoes/2586587-30/) |
-| 20 mai 2026 | Rejeitado o Requerimento. Sim: 115; Não: 313; Total: 428. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2613731-29](../../../../votacoes/2613731-29/) |
-| 19 mai 2026 | Rejeitado o Requerimento. Sim: 126; Não: 274; Abstenção: 2; Total: 402. | Orientação do Governo: sim | <b>nao</b> | <span class="divergiu">divergiu</span> | [2422887-23](../../../../votacoes/2422887-23/) |
-| 19 mai 2026 | Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 123; Total: 440. | Orientação do Governo: nao | <b>sim</b> | <span class="divergiu">divergiu</span> | [2605243-12](../../../../votacoes/2605243-12/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

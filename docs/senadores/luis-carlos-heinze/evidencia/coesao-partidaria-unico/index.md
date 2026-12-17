@@ -2,7 +2,7 @@
 layout: default
 kind: evidencia
 title: "Luis Carlos Heinze — Coesão com o próprio partido, Todas as votações abertas"
-description: "A decomposição completa do número de Luis Carlos Heinze: 90 votações em 5 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
+description: "A decomposição completa do número de Luis Carlos Heinze: 92 votações em 5 páginas, uma por linha, com link para a fonte. Esta traz da 1ª à 20ª."
 ---
 
 # Coesão com o próprio partido
@@ -11,8 +11,8 @@ description: "A decomposição completa do número de Luis Carlos Heinze: 90 vot
 
 <div class="interrompe">
 <h4>A conta inteira, votação por votação</h4>
-<p><b>84,4%</b> é <b>76</b> coincidências em
-<b>90</b> votações computáveis — as outras 14 estão
+<p><b>84,8%</b> é <b>78</b> coincidências em
+<b>92</b> votações computáveis — as outras 14 estão
 aqui também. Nada foi selecionado: a decomposição é completa, e está
 repartida em <b>5 páginas</b> de até 20 votações,
 da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
@@ -25,6 +25,8 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 
 | Data | Votação | Referência | Voto | | Fonte |
 |---|---|---|---|---|---|
+| 16 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres. | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7133](../../../../votacoes/7133/) |
+| 16 dez 2026 | Votação nominal do Projeto de Lei Complementar nº 342, de 2026, nos termos do parecer. | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7136](../../../../votacoes/7136/) |
 | 10 dez 2026 | Votação nominal da Emenda nº 4 (Substitutivo) à PEC nº 26/2026, nos termos do parecer, com as adequações redacionais do Relator (1º Turno). | Maioria do partido: sim (7 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7126](../../../../votacoes/7126/) |
 | 10 dez 2026 | Votação nominal da Proposta de Emenda à Constituição nº 26, de 2026, nos termos do parecer da Comissão Diretora (2º Turno). | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7127](../../../../votacoes/7127/) |
 | 10 dez 2026 | Votação nominal do Projeto de Lei nº 6.155, de 2026, nos termos do parecer, ressalvados os destaques. | Maioria do partido: sim (5 sim / 1 não entre os pares) | <b>nao</b> | <span class="divergiu">divergiu</span> | [7128](../../../../votacoes/7128/) |
@@ -43,8 +45,6 @@ da mais recente para a mais antiga. Esta traz da <b>1ª</b> à
 | 24 mar 2026 | Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque. | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7050](../../../../votacoes/7050/) |
 | 24 mar 2026 | Votação nominal do Projeto de Lei Complementar nº 77, de 2026, nos termos do parecer. | Maioria do partido: sim (5 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7051](../../../../votacoes/7051/) |
 | 24 fev 2026 | Votação nominal da Emenda nº 5 (Substitutivo) à Proposta de Emenda à Constituição nº 22, de 2025, nos termos do parecer de Plenário (1º Turno). | Maioria do partido: sim (5 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7047](../../../../votacoes/7047/) |
-| 24 fev 2026 | Votação nominal da Proposta de Emenda à Constituição nº 22, de 2025, nos termos do parecer da Comissão Diretora (2º Turno). | Maioria do partido: sim (6 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7048](../../../../votacoes/7048/) |
-| 10 dez 2025 | Votação nominal da Emenda nº 117 (Substitutivo) ao Projeto de Lei nº 5.582, de 2025, nos termos do parecer. | Maioria do partido: sim (4 sim / 0 não entre os pares) | <b>sim</b> | <span class="coincidiu">coincidiu</span> | [7037](../../../../votacoes/7037/) |
 {: .t-evid}
 
 <nav class="paginacao" aria-label="Páginas da decomposição">

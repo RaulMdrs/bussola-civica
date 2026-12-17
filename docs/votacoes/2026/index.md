@@ -2,17 +2,31 @@
 layout: default
 kind: indice
 title: "Votações de 2026"
-description: "As 185 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
+description: "As 199 votações de 2026 com voto individual recuperável, e como a bancada gaúcha votou em cada uma."
 ---
 
 # Votações de 2026
 
-<p class="subtitulo">185 votações com voto individual recuperável.</p>
+<p class="subtitulo">199 votações com voto individual recuperável.</p>
 
 <p class="anos">Outros anos: <b>2026</b> · <a href="../2025/">2025</a> · <a href="../2024/">2024</a> · <a href="../2023/">2023</a></p>
 
 | Data | Votação | Casa | Chamada |
 |---|---|---|---|
+| 16 dez 2026 | [Rejeitado o Requerimento.](../2234260-206/) | <span class="escopo">Câmara</span> | rejeitada |
+| 16 dez 2026 | [Aprovada a Emenda do Senado Federal ao Projeto de Lei nº 6.461, de 2019.](../2234260-208/) | <span class="escopo">Câmara</span> | aprovada |
+| 16 dez 2026 | [Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a pa](../2364109-60/) | <span class="escopo">Câmara</span> | aprovada |
+| 16 dez 2026 | [Aprovada a Preferência.](../2639692-58/) | <span class="escopo">Câmara</span> | aprovada |
+| 16 dez 2026 | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).](../2665839-7/) | <span class="escopo">Câmara</span> | aprovada |
+| 16 dez 2026 | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.](../7133/) | <span class="escopo">Senado</span> | rejeitada |
+| 16 dez 2026 | [Votação nominal do Projeto de Lei Complementar nº 321, de 2026, nos termos do parecer.](../7134/) | <span class="escopo">Senado</span> | rejeitada |
+| 16 dez 2026 | [Votação nominal do Projeto de Lei Complementar nº 342, de 2026, nos termos do parecer.](../7136/) | <span class="escopo">Senado</span> | rejeitada |
+| 16 dez 2026 | [Mantido o texto.](../749470-479/) | <span class="escopo">Câmara</span> | — |
+| 15 dez 2026 | [Aprovado o Requerimento.](../2617268-38/) | <span class="escopo">Câmara</span> | aprovada |
+| 15 dez 2026 | [Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, re](../2647154-30/) | <span class="escopo">Câmara</span> | aprovada |
+| 15 dez 2026 | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relat](../2660024-26/) | <span class="escopo">Câmara</span> | aprovada |
+| 15 dez 2026 | [Rejeitadas as Emendas de Plenário ao Substitutivo.](../2660024-29/) | <span class="escopo">Câmara</span> | rejeitada |
+| 15 dez 2026 | [Rejeitada a Emenda de Plenário n. 8.](../2660024-36/) | <span class="escopo">Câmara</span> | rejeitada |
 | 11 dez 2026 | [Rejeitado o Requerimento.](../2119881-419/) | <span class="escopo">Câmara</span> | rejeitada |
 | 11 dez 2026 | [Mantido o texto.](../2119881-422/) | <span class="escopo">Câmara</span> | — |
 | 11 dez 2026 | [Suprimido o texto.](../2119881-425/) | <span class="escopo">Câmara</span> | — |

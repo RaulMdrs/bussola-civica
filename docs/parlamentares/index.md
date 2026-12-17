@@ -25,212 +25,212 @@ description: "Os 31 deputados federais do Rio Grande do Sul: alinhamento com o g
 <text x="104" y="18" class="eixo-rot">alinhamento com o governo federal, no mérito →</text>
 </g>
 <a href="marcio-biolchi/">
-<title>Márcio Biolchi (MDB) — alinhamento com o governo federal, no mérito 83,8%, coesão com o próprio partido 90,7%, apurados em 429 votações</title>
-<circle cx="745.8" cy="87.0" r="5.7" class="orbe"/>
-<circle cx="745.8" cy="87.0" r="2.8" class="corpo"/>
-<text x="732.0" y="91.0" text-anchor="end" class="rotulo">Márcio Biolchi</text>
+<title>Márcio Biolchi (MDB) — alinhamento com o governo federal, no mérito 84,0%, coesão com o próprio partido 90,8%, apurados em 434 votações</title>
+<circle cx="747.6" cy="87.0" r="5.7" class="orbe"/>
+<circle cx="747.6" cy="87.0" r="2.8" class="corpo"/>
+<text x="733.9" y="91.0" text-anchor="end" class="rotulo">Márcio Biolchi</text>
 </a>
 <a href="alceu-moreira/">
-<title>Alceu Moreira (MDB) — alinhamento com o governo federal, no mérito 58,1%, coesão com o próprio partido 73,6%, apurados em 535 votações</title>
-<circle cx="548.8" cy="117.0" r="9.8" class="orbe"/>
-<circle cx="548.8" cy="117.0" r="2.8" class="corpo"/>
-<text x="566.6" y="121.0" text-anchor="start" class="rotulo">Alceu Moreira</text>
+<title>Alceu Moreira (MDB) — alinhamento com o governo federal, no mérito 58,3%, coesão com o próprio partido 73,4%, apurados em 542 votações</title>
+<circle cx="550.4" cy="117.0" r="9.9" class="orbe"/>
+<circle cx="550.4" cy="117.0" r="2.8" class="corpo"/>
+<text x="568.3" y="121.0" text-anchor="start" class="rotulo">Alceu Moreira</text>
 </a>
 <line x1="90" y1="78" x2="90" y2="126" class="chave"/>
 <text x="82" y="106.0" class="sigla-faixa">MDB</text>
 <a href="marcel-van-hattem/">
-<title>Marcel van Hattem (NOVO) — alinhamento com o governo federal, no mérito 27,5%, coesão com o próprio partido 99,3%, apurados em 542 votações</title>
-<circle cx="314.7" cy="161.0" r="3.7" class="orbe"/>
-<circle cx="314.7" cy="161.0" r="2.8" class="corpo"/>
-<text x="326.4" y="165.0" text-anchor="start" class="rotulo">Marcel van Hattem</text>
+<title>Marcel van Hattem (NOVO) — alinhamento com o governo federal, no mérito 27,8%, coesão com o próprio partido 99,3%, apurados em 548 votações</title>
+<circle cx="317.1" cy="161.0" r="3.7" class="orbe"/>
+<circle cx="317.1" cy="161.0" r="2.8" class="corpo"/>
+<text x="328.7" y="165.0" text-anchor="start" class="rotulo">Marcel van Hattem</text>
 </a>
 <line x1="90" y1="152" x2="90" y2="170" class="chave"/>
 <text x="82" y="165.0" class="sigla-faixa">NOVO</text>
 <a href="daiana-santos/">
-<title>Daiana Santos (PCdoB) — alinhamento com o governo federal, no mérito 94,9%, coesão com o próprio partido 97,4%, apurados em 470 votações</title>
-<circle cx="830.9" cy="205.0" r="4.1" class="orbe"/>
-<circle cx="830.9" cy="205.0" r="2.8" class="corpo"/>
-<text x="818.8" y="209.0" text-anchor="end" class="rotulo">Daiana Santos</text>
+<title>Daiana Santos (PCdoB) — alinhamento com o governo federal, no mérito 94,7%, coesão com o próprio partido 97,5%, apurados em 478 votações</title>
+<circle cx="829.6" cy="205.0" r="4.1" class="orbe"/>
+<circle cx="829.6" cy="205.0" r="2.8" class="corpo"/>
+<text x="817.5" y="209.0" text-anchor="end" class="rotulo">Daiana Santos</text>
 </a>
 <line x1="90" y1="196" x2="90" y2="214" class="chave"/>
 <text x="82" y="209.0" class="sigla-faixa">PCdoB</text>
 <a href="afonso-motta/">
-<title>Afonso Motta (PDT) — alinhamento com o governo federal, no mérito 85,5%, coesão com o próprio partido 91,9%, apurados em 509 votações</title>
-<circle cx="758.7" cy="249.0" r="5.4" class="orbe"/>
-<circle cx="758.7" cy="249.0" r="2.8" class="corpo"/>
-<text x="745.3" y="253.0" text-anchor="end" class="rotulo">Afonso Motta</text>
+<title>Afonso Motta (PDT) — alinhamento com o governo federal, no mérito 85,7%, coesão com o próprio partido 91,9%, apurados em 517 votações</title>
+<circle cx="760.6" cy="249.0" r="5.4" class="orbe"/>
+<circle cx="760.6" cy="249.0" r="2.8" class="corpo"/>
+<text x="747.1" y="253.0" text-anchor="end" class="rotulo">Afonso Motta</text>
 </a>
 <a href="pompeo-de-mattos/">
-<title>Pompeo de Mattos (PDT) — alinhamento com o governo federal, no mérito 84,3%, coesão com o próprio partido 89,5%, apurados em 493 votações</title>
-<circle cx="749.7" cy="279.0" r="6.0" class="orbe"/>
-<circle cx="749.7" cy="279.0" r="2.8" class="corpo"/>
-<text x="735.6" y="283.0" text-anchor="end" class="rotulo">Pompeo de Mattos</text>
+<title>Pompeo de Mattos (PDT) — alinhamento com o governo federal, no mérito 84,6%, coesão com o próprio partido 89,4%, apurados em 500 votações</title>
+<circle cx="751.7" cy="279.0" r="6.0" class="orbe"/>
+<circle cx="751.7" cy="279.0" r="2.8" class="corpo"/>
+<text x="737.7" y="283.0" text-anchor="end" class="rotulo">Pompeo de Mattos</text>
 </a>
 <line x1="90" y1="240" x2="90" y2="288" class="chave"/>
 <text x="82" y="268.0" class="sigla-faixa">PDT</text>
 <a href="giovani-cherini/">
-<title>Giovani Cherini (PL) — alinhamento com o governo federal, no mérito 33,0%, coesão com o próprio partido 93,8%, apurados em 516 votações</title>
-<circle cx="356.8" cy="323.0" r="5.0" class="orbe"/>
-<circle cx="356.8" cy="323.0" r="2.8" class="corpo"/>
-<text x="369.8" y="327.0" text-anchor="start" class="rotulo">Giovani Cherini</text>
-</a>
-<a href="bibo-nunes/">
-<title>Bibo Nunes (PL) — alinhamento com o governo federal, no mérito 32,0%, coesão com o próprio partido 95,3%, apurados em 548 votações</title>
-<circle cx="349.2" cy="353.0" r="4.6" class="orbe"/>
-<circle cx="349.2" cy="353.0" r="2.8" class="corpo"/>
-<text x="361.8" y="357.0" text-anchor="start" class="rotulo">Bibo Nunes</text>
+<title>Giovani Cherini (PL) — alinhamento com o governo federal, no mérito 32,9%, coesão com o próprio partido 93,7%, apurados em 522 votações</title>
+<circle cx="355.6" cy="323.0" r="5.0" class="orbe"/>
+<circle cx="355.6" cy="323.0" r="2.8" class="corpo"/>
+<text x="368.7" y="327.0" text-anchor="start" class="rotulo">Giovani Cherini</text>
 </a>
 <a href="zucco/">
-<title>Zucco (PL) — alinhamento com o governo federal, no mérito 31,3%, coesão com o próprio partido 83,1%, apurados em 575 votações</title>
-<circle cx="344.1" cy="383.0" r="7.5" class="orbe"/>
-<circle cx="344.1" cy="383.0" r="2.8" class="corpo"/>
-<text x="359.7" y="387.0" text-anchor="start" class="rotulo">Zucco</text>
+<title>Zucco (PL) — alinhamento com o governo federal, no mérito 32,2%, coesão com o próprio partido 82,6%, apurados em 582 votações</title>
+<circle cx="350.5" cy="353.0" r="7.7" class="orbe"/>
+<circle cx="350.5" cy="353.0" r="2.8" class="corpo"/>
+<text x="366.1" y="357.0" text-anchor="start" class="rotulo">Zucco</text>
+</a>
+<a href="bibo-nunes/">
+<title>Bibo Nunes (PL) — alinhamento com o governo federal, no mérito 32,0%, coesão com o próprio partido 95,3%, apurados em 555 votações</title>
+<circle cx="348.8" cy="383.0" r="4.6" class="orbe"/>
+<circle cx="348.8" cy="383.0" r="2.8" class="corpo"/>
+<text x="361.4" y="387.0" text-anchor="start" class="rotulo">Bibo Nunes</text>
 </a>
 <a href="marcelo-moraes/">
-<title>Marcelo Moraes (PL) — alinhamento com o governo federal, no mérito 31,0%, coesão com o próprio partido 94,2%, apurados em 451 votações</title>
-<circle cx="341.2" cy="413.0" r="4.9" class="orbe"/>
-<circle cx="341.2" cy="413.0" r="2.8" class="corpo"/>
-<text x="354.1" y="417.0" text-anchor="start" class="rotulo">Marcelo Moraes</text>
+<title>Marcelo Moraes (PL) — alinhamento com o governo federal, no mérito 30,7%, coesão com o próprio partido 94,3%, apurados em 458 votações</title>
+<circle cx="339.4" cy="413.0" r="4.9" class="orbe"/>
+<circle cx="339.4" cy="413.0" r="2.8" class="corpo"/>
+<text x="352.2" y="417.0" text-anchor="start" class="rotulo">Marcelo Moraes</text>
 </a>
 <a href="osmar-terra/">
-<title>Osmar Terra (PL) — alinhamento com o governo federal, no mérito 29,5%, coesão com o próprio partido 65,5%, apurados em 476 votações</title>
-<circle cx="330.0" cy="443.0" r="11.8" class="orbe"/>
-<circle cx="330.0" cy="443.0" r="2.8" class="corpo"/>
-<text x="349.8" y="447.0" text-anchor="start" class="rotulo">Osmar Terra</text>
+<title>Osmar Terra (PL) — alinhamento com o governo federal, no mérito 29,6%, coesão com o próprio partido 66,0%, apurados em 483 votações</title>
+<circle cx="330.5" cy="443.0" r="11.6" class="orbe"/>
+<circle cx="330.5" cy="443.0" r="2.8" class="corpo"/>
+<text x="350.1" y="447.0" text-anchor="start" class="rotulo">Osmar Terra</text>
 </a>
 <a href="sanderson/">
-<title>Sanderson (PL) — alinhamento com o governo federal, no mérito 29,0%, coesão com o próprio partido 93,6%, apurados em 535 votações</title>
-<circle cx="326.3" cy="473.0" r="5.0" class="orbe"/>
-<circle cx="326.3" cy="473.0" r="2.8" class="corpo"/>
-<text x="339.3" y="477.0" text-anchor="start" class="rotulo">Sanderson</text>
+<title>Sanderson (PL) — alinhamento com o governo federal, no mérito 28,8%, coesão com o próprio partido 93,5%, apurados em 541 votações</title>
+<circle cx="324.9" cy="473.0" r="5.1" class="orbe"/>
+<circle cx="324.9" cy="473.0" r="2.8" class="corpo"/>
+<text x="338.0" y="477.0" text-anchor="start" class="rotulo">Sanderson</text>
 </a>
 <a href="mauricio-marcon/">
-<title>Mauricio Marcon (PL) — alinhamento com o governo federal, no mérito 28,7%, coesão com o próprio partido 53,8%, apurados em 556 votações</title>
-<circle cx="324.1" cy="503.0" r="14.6" class="orbe"/>
-<circle cx="324.1" cy="503.0" r="2.8" class="corpo"/>
-<text x="346.7" y="507.0" text-anchor="start" class="rotulo">Mauricio Marcon</text>
+<title>Mauricio Marcon (PL) — alinhamento com o governo federal, no mérito 28,6%, coesão com o próprio partido 54,3%, apurados em 562 votações</title>
+<circle cx="323.3" cy="503.0" r="14.5" class="orbe"/>
+<circle cx="323.3" cy="503.0" r="2.8" class="corpo"/>
+<text x="345.8" y="507.0" text-anchor="start" class="rotulo">Mauricio Marcon</text>
 </a>
 <line x1="90" y1="314" x2="90" y2="512" class="chave"/>
 <text x="82" y="417.0" class="sigla-faixa">PL</text>
-<a href="afonso-hamm/">
-<title>Afonso Hamm (PP) — alinhamento com o governo federal, no mérito 48,9%, coesão com o próprio partido 69,2%, apurados em 474 votações</title>
-<circle cx="478.8" cy="547.0" r="10.9" class="orbe"/>
-<circle cx="478.8" cy="547.0" r="2.8" class="corpo"/>
-<text x="497.7" y="551.0" text-anchor="start" class="rotulo">Afonso Hamm</text>
-</a>
 <a href="pedro-westphalen/">
-<title>Pedro Westphalen (PP) — alinhamento com o governo federal, no mérito 48,5%, coesão com o próprio partido 68,3%, apurados em 521 votações</title>
-<circle cx="475.7" cy="577.0" r="11.1" class="orbe"/>
-<circle cx="475.7" cy="577.0" r="2.8" class="corpo"/>
-<text x="494.8" y="581.0" text-anchor="start" class="rotulo">Pedro Westphalen</text>
+<title>Pedro Westphalen (PP) — alinhamento com o governo federal, no mérito 48,6%, coesão com o próprio partido 68,0%, apurados em 528 votações</title>
+<circle cx="475.9" cy="547.0" r="11.2" class="orbe"/>
+<circle cx="475.9" cy="547.0" r="2.8" class="corpo"/>
+<text x="495.1" y="551.0" text-anchor="start" class="rotulo">Pedro Westphalen</text>
+</a>
+<a href="afonso-hamm/">
+<title>Afonso Hamm (PP) — alinhamento com o governo federal, no mérito 48,4%, coesão com o próprio partido 69,0%, apurados em 480 votações</title>
+<circle cx="474.9" cy="577.0" r="10.9" class="orbe"/>
+<circle cx="474.9" cy="577.0" r="2.8" class="corpo"/>
+<text x="493.9" y="581.0" text-anchor="start" class="rotulo">Afonso Hamm</text>
 </a>
 <a href="covatti-filho/">
-<title>Covatti Filho (PP) — alinhamento com o governo federal, no mérito 35,4%, coesão com o próprio partido 55,8%, apurados em 455 votações</title>
-<circle cx="375.0" cy="607.0" r="14.1" class="orbe"/>
-<circle cx="375.0" cy="607.0" r="2.8" class="corpo"/>
-<text x="397.1" y="611.0" text-anchor="start" class="rotulo">Covatti Filho</text>
+<title>Covatti Filho (PP) — alinhamento com o governo federal, no mérito 35,3%, coesão com o próprio partido 55,4%, apurados em 460 votações</title>
+<circle cx="374.1" cy="607.0" r="14.2" class="orbe"/>
+<circle cx="374.1" cy="607.0" r="2.8" class="corpo"/>
+<text x="396.3" y="611.0" text-anchor="start" class="rotulo">Covatti Filho</text>
 </a>
 <a href="any-ortiz/">
-<title>Any Ortiz (PP) — alinhamento com o governo federal, no mérito 34,7%, coesão com o próprio partido 62,1%, apurados em 428 votações</title>
-<circle cx="369.9" cy="637.0" r="12.6" class="orbe"/>
-<circle cx="369.9" cy="637.0" r="2.8" class="corpo"/>
-<text x="390.5" y="641.0" text-anchor="start" class="rotulo">Any Ortiz</text>
+<title>Any Ortiz (PP) — alinhamento com o governo federal, no mérito 34,9%, coesão com o próprio partido 62,0%, apurados em 434 votações</title>
+<circle cx="371.6" cy="637.0" r="12.6" class="orbe"/>
+<circle cx="371.6" cy="637.0" r="2.8" class="corpo"/>
+<text x="392.3" y="641.0" text-anchor="start" class="rotulo">Any Ortiz</text>
 </a>
 <line x1="90" y1="538" x2="90" y2="646" class="chave"/>
 <text x="82" y="596.0" class="sigla-faixa">PP</text>
 <a href="heitor-schuch/">
-<title>Heitor Schuch (PSD) — alinhamento com o governo federal, no mérito 88,7%, coesão com o próprio partido 93,3%, apurados em 357 votações</title>
-<circle cx="783.5" cy="681.0" r="5.1" class="orbe"/>
-<circle cx="783.5" cy="681.0" r="2.8" class="corpo"/>
-<text x="770.4" y="685.0" text-anchor="end" class="rotulo">Heitor Schuch</text>
+<title>Heitor Schuch (PSD) — alinhamento com o governo federal, no mérito 88,6%, coesão com o próprio partido 93,1%, apurados em 364 votações</title>
+<circle cx="782.7" cy="681.0" r="5.1" class="orbe"/>
+<circle cx="782.7" cy="681.0" r="2.8" class="corpo"/>
+<text x="769.5" y="685.0" text-anchor="end" class="rotulo">Heitor Schuch</text>
 </a>
 <a href="danrlei-de-deus-hinterholz/">
-<title>Danrlei de Deus Hinterholz (PSD) — alinhamento com o governo federal, no mérito 53,5%, coesão com o próprio partido 70,2%, apurados em 255 votações</title>
-<circle cx="514.1" cy="711.0" r="10.7" class="orbe"/>
-<circle cx="514.1" cy="711.0" r="2.8" class="corpo"/>
-<text x="532.7" y="715.0" text-anchor="start" class="rotulo">Danrlei de Deus Hinterholz</text>
+<title>Danrlei de Deus Hinterholz (PSD) — alinhamento com o governo federal, no mérito 53,5%, coesão com o próprio partido 69,6%, apurados em 260 votações</title>
+<circle cx="513.5" cy="711.0" r="10.8" class="orbe"/>
+<circle cx="513.5" cy="711.0" r="2.8" class="corpo"/>
+<text x="532.3" y="715.0" text-anchor="start" class="rotulo">Danrlei de Deus Hinterholz</text>
 </a>
 <a href="lucas-redecker/">
-<title>Lucas Redecker (PSD) — alinhamento com o governo federal, no mérito 41,7%, coesão com o próprio partido 63,2%, apurados em 570 votações</title>
-<circle cx="423.6" cy="741.0" r="12.3" class="orbe"/>
-<circle cx="423.6" cy="741.0" r="2.8" class="corpo"/>
-<text x="443.9" y="745.0" text-anchor="start" class="rotulo">Lucas Redecker</text>
+<title>Lucas Redecker (PSD) — alinhamento com o governo federal, no mérito 42,0%, coesão com o próprio partido 63,3%, apurados em 577 votações</title>
+<circle cx="425.4" cy="741.0" r="12.3" class="orbe"/>
+<circle cx="425.4" cy="741.0" r="2.8" class="corpo"/>
+<text x="445.7" y="745.0" text-anchor="start" class="rotulo">Lucas Redecker</text>
 </a>
 <line x1="90" y1="672" x2="90" y2="750" class="chave"/>
 <text x="82" y="715.0" class="sigla-faixa">PSD</text>
 <a href="daniel-trzeciak/">
-<title>Daniel Trzeciak (PSDB) — alinhamento com o governo federal, no mérito 48,3%, coesão com o próprio partido 71,1%, apurados em 515 votações</title>
-<circle cx="474.2" cy="785.0" r="10.4" class="orbe"/>
-<circle cx="474.2" cy="785.0" r="2.8" class="corpo"/>
-<text x="492.6" y="789.0" text-anchor="start" class="rotulo">Daniel Trzeciak</text>
+<title>Daniel Trzeciak (PSDB) — alinhamento com o governo federal, no mérito 48,3%, coesão com o próprio partido 70,9%, apurados em 522 votações</title>
+<circle cx="474.4" cy="785.0" r="10.5" class="orbe"/>
+<circle cx="474.4" cy="785.0" r="2.8" class="corpo"/>
+<text x="492.8" y="789.0" text-anchor="start" class="rotulo">Daniel Trzeciak</text>
 </a>
 <line x1="90" y1="776" x2="90" y2="794" class="chave"/>
 <text x="82" y="789.0" class="sigla-faixa">PSDB</text>
 <a href="fernanda-melchionna/">
-<title>Fernanda Melchionna (PSOL) — alinhamento com o governo federal, no mérito 82,0%, coesão com o próprio partido 97,7%, apurados em 485 votações</title>
-<circle cx="732.0" cy="829.0" r="4.0" class="orbe"/>
-<circle cx="732.0" cy="829.0" r="2.8" class="corpo"/>
-<text x="720.0" y="833.0" text-anchor="end" class="rotulo">Fernanda Melchionna</text>
+<title>Fernanda Melchionna (PSOL) — alinhamento com o governo federal, no mérito 82,0%, coesão com o próprio partido 97,8%, apurados em 492 votações</title>
+<circle cx="732.2" cy="829.0" r="4.0" class="orbe"/>
+<circle cx="732.2" cy="829.0" r="2.8" class="corpo"/>
+<text x="720.1" y="833.0" text-anchor="end" class="rotulo">Fernanda Melchionna</text>
 </a>
 <line x1="90" y1="820" x2="90" y2="838" class="chave"/>
 <text x="82" y="833.0" class="sigla-faixa">PSOL</text>
 <a href="bohn-gass/">
-<title>Bohn Gass (PT) — alinhamento com o governo federal, no mérito 97,5%, coesão com o próprio partido 98,0%, apurados em 552 votações</title>
-<circle cx="850.6" cy="873.0" r="4.0" class="orbe"/>
-<circle cx="850.6" cy="873.0" r="2.8" class="corpo"/>
-<text x="838.7" y="877.0" text-anchor="end" class="rotulo">Bohn Gass</text>
+<title>Bohn Gass (PT) — alinhamento com o governo federal, no mérito 97,3%, coesão com o próprio partido 98,0%, apurados em 558 votações</title>
+<circle cx="849.2" cy="873.0" r="4.0" class="orbe"/>
+<circle cx="849.2" cy="873.0" r="2.8" class="corpo"/>
+<text x="837.2" y="877.0" text-anchor="end" class="rotulo">Bohn Gass</text>
 </a>
 <a href="paulo-pimenta/">
-<title>Paulo Pimenta (PT) — alinhamento com o governo federal, no mérito 97,4%, coesão com o próprio partido 97,9%, apurados em 281 votações</title>
-<circle cx="850.1" cy="903.0" r="4.0" class="orbe"/>
-<circle cx="850.1" cy="903.0" r="2.8" class="corpo"/>
-<text x="838.1" y="907.0" text-anchor="end" class="rotulo">Paulo Pimenta</text>
+<title>Paulo Pimenta (PT) — alinhamento com o governo federal, no mérito 97,1%, coesão com o próprio partido 97,9%, apurados em 289 votações</title>
+<circle cx="847.5" cy="903.0" r="4.0" class="orbe"/>
+<circle cx="847.5" cy="903.0" r="2.8" class="corpo"/>
+<text x="835.5" y="907.0" text-anchor="end" class="rotulo">Paulo Pimenta</text>
 </a>
 <a href="denise-pessoa/">
-<title>Denise Pessôa (PT) — alinhamento com o governo federal, no mérito 96,3%, coesão com o próprio partido 97,2%, apurados em 544 votações</title>
-<circle cx="841.4" cy="933.0" r="4.2" class="orbe"/>
-<circle cx="841.4" cy="933.0" r="2.8" class="corpo"/>
-<text x="829.3" y="937.0" text-anchor="end" class="rotulo">Denise Pessôa</text>
+<title>Denise Pessôa (PT) — alinhamento com o governo federal, no mérito 96,1%, coesão com o próprio partido 97,3%, apurados em 552 votações</title>
+<circle cx="840.1" cy="933.0" r="4.2" class="orbe"/>
+<circle cx="840.1" cy="933.0" r="2.8" class="corpo"/>
+<text x="828.0" y="937.0" text-anchor="end" class="rotulo">Denise Pessôa</text>
 </a>
 <a href="alexandre-lindenmeyer/">
-<title>Alexandre Lindenmeyer (PT) — alinhamento com o governo federal, no mérito 95,8%, coesão com o próprio partido 96,4%, apurados em 496 votações</title>
-<circle cx="837.5" cy="963.0" r="4.4" class="orbe"/>
-<circle cx="837.5" cy="963.0" r="2.8" class="corpo"/>
-<text x="825.2" y="967.0" text-anchor="end" class="rotulo">Alexandre Lindenmeyer</text>
+<title>Alexandre Lindenmeyer (PT) — alinhamento com o governo federal, no mérito 95,8%, coesão com o próprio partido 96,4%, apurados em 501 votações</title>
+<circle cx="837.9" cy="963.0" r="4.4" class="orbe"/>
+<circle cx="837.9" cy="963.0" r="2.8" class="corpo"/>
+<text x="825.6" y="967.0" text-anchor="end" class="rotulo">Alexandre Lindenmeyer</text>
 </a>
 <a href="maria-do-rosario/">
-<title>Maria do Rosário (PT) — alinhamento com o governo federal, no mérito 95,3%, coesão com o próprio partido 96,9%, apurados em 447 votações</title>
-<circle cx="833.8" cy="993.0" r="4.3" class="orbe"/>
-<circle cx="833.8" cy="993.0" r="2.8" class="corpo"/>
-<text x="821.6" y="997.0" text-anchor="end" class="rotulo">Maria do Rosário</text>
+<title>Maria do Rosário (PT) — alinhamento com o governo federal, no mérito 95,1%, coesão com o próprio partido 96,9%, apurados em 453 votações</title>
+<circle cx="832.3" cy="993.0" r="4.2" class="orbe"/>
+<circle cx="832.3" cy="993.0" r="2.8" class="corpo"/>
+<text x="820.1" y="997.0" text-anchor="end" class="rotulo">Maria do Rosário</text>
 </a>
 <a href="marcon/">
-<title>Marcon (PT) — alinhamento com o governo federal, no mérito 94,8%, coesão com o próprio partido 95,8%, apurados em 524 votações</title>
-<circle cx="830.3" cy="1023.0" r="4.5" class="orbe"/>
-<circle cx="830.3" cy="1023.0" r="2.8" class="corpo"/>
-<text x="817.8" y="1027.0" text-anchor="end" class="rotulo">Marcon</text>
+<title>Marcon (PT) — alinhamento com o governo federal, no mérito 94,7%, coesão com o próprio partido 95,9%, apurados em 532 votações</title>
+<circle cx="829.2" cy="1023.0" r="4.5" class="orbe"/>
+<circle cx="829.2" cy="1023.0" r="2.8" class="corpo"/>
+<text x="816.7" y="1027.0" text-anchor="end" class="rotulo">Marcon</text>
 </a>
 <line x1="90" y1="864" x2="90" y2="1032" class="chave"/>
 <text x="82" y="952.0" class="sigla-faixa">PT</text>
 <a href="carlos-gomes/">
-<title>Carlos Gomes (REPUBLICANOS) — alinhamento com o governo federal, no mérito 84,0%, coesão com o próprio partido 95,9%, apurados em 145 votações</title>
-<circle cx="747.7" cy="1067.0" r="4.5" class="orbe"/>
-<circle cx="747.7" cy="1067.0" r="2.8" class="corpo"/>
-<text x="735.2" y="1071.0" text-anchor="end" class="rotulo">Carlos Gomes</text>
+<title>Carlos Gomes (REPUBLICANOS) — alinhamento com o governo federal, no mérito 84,1%, coesão com o próprio partido 95,4%, apurados em 152 votações</title>
+<circle cx="748.4" cy="1067.0" r="4.6" class="orbe"/>
+<circle cx="748.4" cy="1067.0" r="2.8" class="corpo"/>
+<text x="735.8" y="1071.0" text-anchor="end" class="rotulo">Carlos Gomes</text>
 </a>
 <a href="franciane-bayer/">
-<title>Franciane Bayer (REPUBLICANOS) — alinhamento com o governo federal, no mérito 59,5%, coesão com o próprio partido 80,3%, apurados em 539 votações</title>
-<circle cx="559.6" cy="1097.0" r="8.2" class="orbe"/>
-<circle cx="559.6" cy="1097.0" r="2.8" class="corpo"/>
-<text x="575.8" y="1101.0" text-anchor="start" class="rotulo">Franciane Bayer</text>
+<title>Franciane Bayer (REPUBLICANOS) — alinhamento com o governo federal, no mérito 59,7%, coesão com o próprio partido 80,6%, apurados em 547 votações</title>
+<circle cx="561.1" cy="1097.0" r="8.2" class="orbe"/>
+<circle cx="561.1" cy="1097.0" r="2.8" class="corpo"/>
+<text x="577.3" y="1101.0" text-anchor="start" class="rotulo">Franciane Bayer</text>
 </a>
 <line x1="90" y1="1058" x2="90" y2="1106" class="chave"/>
 <text x="82" y="1086.0" class="sigla-faixa">REPUBLICANOS</text>
 <a href="luiz-carlos-busato/">
-<title>Luiz Carlos Busato (UNIÃO) — alinhamento com o governo federal, no mérito 78,1%, coesão com o próprio partido 92,0%, apurados em 525 votações</title>
-<circle cx="702.6" cy="1141.0" r="5.4" class="orbe"/>
-<circle cx="702.6" cy="1141.0" r="2.8" class="corpo"/>
-<text x="689.2" y="1145.0" text-anchor="end" class="rotulo">Luiz Carlos Busato</text>
+<title>Luiz Carlos Busato (UNIÃO) — alinhamento com o governo federal, no mérito 78,0%, coesão com o próprio partido 91,9%, apurados em 533 votações</title>
+<circle cx="701.8" cy="1141.0" r="5.4" class="orbe"/>
+<circle cx="701.8" cy="1141.0" r="2.8" class="corpo"/>
+<text x="688.3" y="1145.0" text-anchor="end" class="rotulo">Luiz Carlos Busato</text>
 </a>
 <line x1="90" y1="1132" x2="90" y2="1150" class="chave"/>
 <text x="82" y="1145.0" class="sigla-faixa">UNIÃO</text>
@@ -243,7 +243,7 @@ página até a tabela, que traz os mesmos números em texto.</p>
 <div class="legenda">
 <div class="legenda-coluna">
 <p><b>Como ler.</b> Cada corpo é um parlamentar; a posição horizontal é o alinhamento com o governo, e essa comparação vale entre todos, porque a referência é a mesma — a orientação declarada do Governo. <b>A órbita ao redor é outra coisa</b>: mede o quanto o voto se afasta da maioria da própria bancada. Órbita pequena é quem quase nunca destoa dos seus.</p>
-<p><b>O gráfico não mostra o <code>n</code></b>, e nenhum ponto deve ser lido sem ele: os denominadores vão de <b>145 a 575 votações</b>, porque cada parlamentar é medido só no seu período de exercício. O <code>n</code> de cada um está na tabela abaixo e no perfil — e aparece ao passar o cursor sobre o corpo, que é acréscimo, não substituto.</p>
+<p><b>O gráfico não mostra o <code>n</code></b>, e nenhum ponto deve ser lido sem ele: os denominadores vão de <b>152 a 582 votações</b>, porque cada parlamentar é medido só no seu período de exercício. O <code>n</code> de cada um está na tabela abaixo e no perfil — e aparece ao passar o cursor sobre o corpo, que é acréscimo, não substituto.</p>
 </div>
 <div class="legenda-coluna">
 <p class="cautela"><b>Por isso cada partido tem sua faixa.</b> Coesão só significa alguma coisa dentro da mesma legenda: a referência dela é a maioria daquele partido, e são maiorias diferentes. Marcel van Hattem tem 99% de coesão com o NOVO e Bohn Gass tem 98% com o PT — órbitas quase idênticas, e política oposta. Num gráfico que pusesse coesão num eixo, os dois ficariam colados, e a proximidade diria algo falso sem que ninguém tivesse escrito uma frase falsa.</p>
@@ -254,37 +254,37 @@ página até a tabela, que traz os mesmos números em texto.</p>
 
 | Parlamentar | Partido | Alinh. c/ governo | Coesão partidária | Votações (n) |
 |---|---|---:|---:|---:|
-| <img class="retrato retrato-linha" src="../assets/fotos/afonso-hamm.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Afonso Hamm">[Afonso Hamm](afonso-hamm/) | <span class="sigla">PP</span> | <span class="valor">48,9%</span> | <span class="valor">69,2%</span> | <span class="n">n&nbsp;=&nbsp;<b>374</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/afonso-motta.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Afonso Motta">[Afonso Motta](afonso-motta/) | <span class="sigla">PDT</span> | <span class="valor">85,5%</span> | <span class="valor">91,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>413</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/alceu-moreira.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Alceu Moreira">[Alceu Moreira](alceu-moreira/) | <span class="sigla">MDB</span> | <span class="valor">58,1%</span> | <span class="valor">73,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>434</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/alexandre-lindenmeyer.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Alexandre Lindenmeyer">[Alexandre Lindenmeyer](alexandre-lindenmeyer/) | <span class="sigla">PT</span> | <span class="valor">95,8%</span> | <span class="valor">96,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>401</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/any-ortiz.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Any Ortiz">[Any Ortiz](any-ortiz/) | <span class="sigla">PP</span> | <span class="valor">34,7%</span> | <span class="valor">62,1%</span> | <span class="n">n&nbsp;=&nbsp;<b>409</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/bibo-nunes.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Bibo Nunes">[Bibo Nunes](bibo-nunes/) | <span class="sigla">PL</span> | <span class="valor">32,0%</span> | <span class="valor">95,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>428</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/bohn-gass.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Bohn Gass">[Bohn Gass](bohn-gass/) | <span class="sigla">PT</span> | <span class="valor">97,5%</span> | <span class="valor">98,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>435</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/carlos-gomes.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Carlos Gomes">[Carlos Gomes](carlos-gomes/) | <span class="sigla">REPUBLICANOS</span> | <span class="valor">84,0%</span> | <span class="valor">95,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>119</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/covatti-filho.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Covatti Filho">[Covatti Filho](covatti-filho/) | <span class="sigla">PP</span> | <span class="valor">35,4%</span> | <span class="valor">55,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>376</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/daiana-santos.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Daiana Santos">[Daiana Santos](daiana-santos/) | <span class="sigla">PCdoB</span> | <span class="valor">94,9%</span> | <span class="valor">97,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>372</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/daniel-trzeciak.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Daniel Trzeciak">[Daniel Trzeciak](daniel-trzeciak/) | <span class="sigla">PSDB</span> | <span class="valor">48,3%</span> | <span class="valor">71,1%</span> | <span class="n">n&nbsp;=&nbsp;<b>418</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/danrlei-de-deus-hinterholz.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Danrlei de Deus Hinterholz">[Danrlei de Deus Hinterholz](danrlei-de-deus-hinterholz/) | <span class="sigla">PSD</span> | <span class="valor">53,5%</span> | <span class="valor">70,2%</span> | <span class="n">n&nbsp;=&nbsp;<b>198</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/denise-pessoa.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Denise Pessôa">[Denise Pessôa](denise-pessoa/) | <span class="sigla">PT</span> | <span class="valor">96,3%</span> | <span class="valor">97,2%</span> | <span class="n">n&nbsp;=&nbsp;<b>429</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/fernanda-melchionna.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Fernanda Melchionna">[Fernanda Melchionna](fernanda-melchionna/) | <span class="sigla">PSOL</span> | <span class="valor">82,0%</span> | <span class="valor">97,7%</span> | <span class="n">n&nbsp;=&nbsp;<b>383</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/franciane-bayer.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Franciane Bayer">[Franciane Bayer](franciane-bayer/) | <span class="sigla">REPUBLICANOS</span> | <span class="valor">59,5%</span> | <span class="valor">80,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>422</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/giovani-cherini.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Giovani Cherini">[Giovani Cherini](giovani-cherini/) | <span class="sigla">PL</span> | <span class="valor">33,0%</span> | <span class="valor">93,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>409</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/heitor-schuch.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Heitor Schuch">[Heitor Schuch](heitor-schuch/) | <span class="sigla">PSD</span> | <span class="valor">88,7%</span> | <span class="valor">93,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>301</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/lucas-redecker.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Lucas Redecker">[Lucas Redecker](lucas-redecker/) | <span class="sigla">PSD</span> | <span class="valor">41,7%</span> | <span class="valor">63,2%</span> | <span class="n">n&nbsp;=&nbsp;<b>453</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/luiz-carlos-busato.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Luiz Carlos Busato">[Luiz Carlos Busato](luiz-carlos-busato/) | <span class="sigla">UNIÃO</span> | <span class="valor">78,1%</span> | <span class="valor">92,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>421</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/marcel-van-hattem.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Marcel van Hattem">[Marcel van Hattem](marcel-van-hattem/) | <span class="sigla">NOVO</span> | <span class="valor">27,5%</span> | <span class="valor">99,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>429</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/marcelo-moraes.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Marcelo Moraes">[Marcelo Moraes](marcelo-moraes/) | <span class="sigla">PL</span> | <span class="valor">31,0%</span> | <span class="valor">94,2%</span> | <span class="n">n&nbsp;=&nbsp;<b>352</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/marcon.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Marcon">[Marcon](marcon/) | <span class="sigla">PT</span> | <span class="valor">94,8%</span> | <span class="valor">95,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>425</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/maria-do-rosario.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Maria do Rosário">[Maria do Rosário](maria-do-rosario/) | <span class="sigla">PT</span> | <span class="valor">95,3%</span> | <span class="valor">96,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>360</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/mauricio-marcon.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Mauricio Marcon">[Mauricio Marcon](mauricio-marcon/) | <span class="sigla">PL</span> | <span class="valor">28,7%</span> | <span class="valor">53,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>442</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/marcio-biolchi.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Márcio Biolchi">[Márcio Biolchi](marcio-biolchi/) | <span class="sigla">MDB</span> | <span class="valor">83,8%</span> | <span class="valor">90,7%</span> | <span class="n">n&nbsp;=&nbsp;<b>333</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/osmar-terra.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Osmar Terra">[Osmar Terra](osmar-terra/) | <span class="sigla">PL</span> | <span class="valor">29,5%</span> | <span class="valor">65,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>383</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/paulo-pimenta.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Paulo Pimenta">[Paulo Pimenta](paulo-pimenta/) | <span class="sigla">PT</span> | <span class="valor">97,4%</span> | <span class="valor">97,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>231</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/pedro-westphalen.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Pedro Westphalen">[Pedro Westphalen](pedro-westphalen/) | <span class="sigla">PP</span> | <span class="valor">48,5%</span> | <span class="valor">68,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>408</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/pompeo-de-mattos.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Pompeo de Mattos">[Pompeo de Mattos](pompeo-de-mattos/) | <span class="sigla">PDT</span> | <span class="valor">84,3%</span> | <span class="valor">89,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>401</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/sanderson.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Sanderson">[Sanderson](sanderson/) | <span class="sigla">PL</span> | <span class="valor">29,0%</span> | <span class="valor">93,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>417</b></span> |
-| <img class="retrato retrato-linha" src="../assets/fotos/zucco.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Zucco">[Zucco](zucco/) | <span class="sigla">PL</span> | <span class="valor">31,3%</span> | <span class="valor">83,1%</span> | <span class="n">n&nbsp;=&nbsp;<b>453</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/afonso-hamm.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Afonso Hamm">[Afonso Hamm](afonso-hamm/) | <span class="sigla">PP</span> | <span class="valor">48,4%</span> | <span class="valor">69,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>380</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/afonso-motta.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Afonso Motta">[Afonso Motta](afonso-motta/) | <span class="sigla">PDT</span> | <span class="valor">85,7%</span> | <span class="valor">91,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>420</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/alceu-moreira.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Alceu Moreira">[Alceu Moreira](alceu-moreira/) | <span class="sigla">MDB</span> | <span class="valor">58,3%</span> | <span class="valor">73,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>441</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/alexandre-lindenmeyer.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Alexandre Lindenmeyer">[Alexandre Lindenmeyer](alexandre-lindenmeyer/) | <span class="sigla">PT</span> | <span class="valor">95,8%</span> | <span class="valor">96,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>406</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/any-ortiz.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Any Ortiz">[Any Ortiz](any-ortiz/) | <span class="sigla">PP</span> | <span class="valor">34,9%</span> | <span class="valor">62,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>415</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/bibo-nunes.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Bibo Nunes">[Bibo Nunes](bibo-nunes/) | <span class="sigla">PL</span> | <span class="valor">32,0%</span> | <span class="valor">95,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>435</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/bohn-gass.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Bohn Gass">[Bohn Gass](bohn-gass/) | <span class="sigla">PT</span> | <span class="valor">97,3%</span> | <span class="valor">98,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>441</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/carlos-gomes.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Carlos Gomes">[Carlos Gomes](carlos-gomes/) | <span class="sigla">REPUBLICANOS</span> | <span class="valor">84,1%</span> | <span class="valor">95,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>126</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/covatti-filho.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Covatti Filho">[Covatti Filho](covatti-filho/) | <span class="sigla">PP</span> | <span class="valor">35,3%</span> | <span class="valor">55,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>380</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/daiana-santos.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Daiana Santos">[Daiana Santos](daiana-santos/) | <span class="sigla">PCdoB</span> | <span class="valor">94,7%</span> | <span class="valor">97,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>379</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/daniel-trzeciak.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Daniel Trzeciak">[Daniel Trzeciak](daniel-trzeciak/) | <span class="sigla">PSDB</span> | <span class="valor">48,3%</span> | <span class="valor">70,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>424</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/danrlei-de-deus-hinterholz.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Danrlei de Deus Hinterholz">[Danrlei de Deus Hinterholz](danrlei-de-deus-hinterholz/) | <span class="sigla">PSD</span> | <span class="valor">53,5%</span> | <span class="valor">69,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>202</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/denise-pessoa.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Denise Pessôa">[Denise Pessôa](denise-pessoa/) | <span class="sigla">PT</span> | <span class="valor">96,1%</span> | <span class="valor">97,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>436</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/fernanda-melchionna.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Fernanda Melchionna">[Fernanda Melchionna](fernanda-melchionna/) | <span class="sigla">PSOL</span> | <span class="valor">82,0%</span> | <span class="valor">97,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>389</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/franciane-bayer.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Franciane Bayer">[Franciane Bayer](franciane-bayer/) | <span class="sigla">REPUBLICANOS</span> | <span class="valor">59,7%</span> | <span class="valor">80,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>429</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/giovani-cherini.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Giovani Cherini">[Giovani Cherini](giovani-cherini/) | <span class="sigla">PL</span> | <span class="valor">32,9%</span> | <span class="valor">93,7%</span> | <span class="n">n&nbsp;=&nbsp;<b>414</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/heitor-schuch.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Heitor Schuch">[Heitor Schuch](heitor-schuch/) | <span class="sigla">PSD</span> | <span class="valor">88,6%</span> | <span class="valor">93,1%</span> | <span class="n">n&nbsp;=&nbsp;<b>307</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/lucas-redecker.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Lucas Redecker">[Lucas Redecker](lucas-redecker/) | <span class="sigla">PSD</span> | <span class="valor">42,0%</span> | <span class="valor">63,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>460</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/luiz-carlos-busato.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Luiz Carlos Busato">[Luiz Carlos Busato](luiz-carlos-busato/) | <span class="sigla">UNIÃO</span> | <span class="valor">78,0%</span> | <span class="valor">91,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>428</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/marcel-van-hattem.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Marcel van Hattem">[Marcel van Hattem](marcel-van-hattem/) | <span class="sigla">NOVO</span> | <span class="valor">27,8%</span> | <span class="valor">99,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>435</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/marcelo-moraes.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Marcelo Moraes">[Marcelo Moraes](marcelo-moraes/) | <span class="sigla">PL</span> | <span class="valor">30,7%</span> | <span class="valor">94,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>358</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/marcon.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Marcon">[Marcon](marcon/) | <span class="sigla">PT</span> | <span class="valor">94,7%</span> | <span class="valor">95,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>432</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/maria-do-rosario.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Maria do Rosário">[Maria do Rosário](maria-do-rosario/) | <span class="sigla">PT</span> | <span class="valor">95,1%</span> | <span class="valor">96,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>366</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/mauricio-marcon.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Mauricio Marcon">[Mauricio Marcon](mauricio-marcon/) | <span class="sigla">PL</span> | <span class="valor">28,6%</span> | <span class="valor">54,3%</span> | <span class="n">n&nbsp;=&nbsp;<b>447</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/marcio-biolchi.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Márcio Biolchi">[Márcio Biolchi](marcio-biolchi/) | <span class="sigla">MDB</span> | <span class="valor">84,0%</span> | <span class="valor">90,8%</span> | <span class="n">n&nbsp;=&nbsp;<b>338</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/osmar-terra.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Osmar Terra">[Osmar Terra](osmar-terra/) | <span class="sigla">PL</span> | <span class="valor">29,6%</span> | <span class="valor">66,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>389</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/paulo-pimenta.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Paulo Pimenta">[Paulo Pimenta](paulo-pimenta/) | <span class="sigla">PT</span> | <span class="valor">97,1%</span> | <span class="valor">97,9%</span> | <span class="n">n&nbsp;=&nbsp;<b>238</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/pedro-westphalen.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Pedro Westphalen">[Pedro Westphalen](pedro-westphalen/) | <span class="sigla">PP</span> | <span class="valor">48,6%</span> | <span class="valor">68,0%</span> | <span class="n">n&nbsp;=&nbsp;<b>414</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/pompeo-de-mattos.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Pompeo de Mattos">[Pompeo de Mattos](pompeo-de-mattos/) | <span class="sigla">PDT</span> | <span class="valor">84,6%</span> | <span class="valor">89,4%</span> | <span class="n">n&nbsp;=&nbsp;<b>408</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/sanderson.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Sanderson">[Sanderson](sanderson/) | <span class="sigla">PL</span> | <span class="valor">28,8%</span> | <span class="valor">93,5%</span> | <span class="n">n&nbsp;=&nbsp;<b>423</b></span> |
+| <img class="retrato retrato-linha" src="../assets/fotos/zucco.jpg" width="114" height="152" loading="lazy" alt="Retrato oficial de Zucco">[Zucco](zucco/) | <span class="sigla">PL</span> | <span class="valor">32,2%</span> | <span class="valor">82,6%</span> | <span class="n">n&nbsp;=&nbsp;<b>460</b></span> |
 {: .t-indice}
 
 Valores do escopo de **mérito** — o principal. Cada perfil traz também o
